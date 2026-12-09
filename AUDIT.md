@@ -1,0 +1,54 @@
+# Auditoría por autojuego (src/audit.js)
+
+Uso: `node src/audit.js weights5.json 200 [mix|solo]`. Juega partidas completas (IA fácil/media/difícil, jugadas aleatorias, 2-4 jugadores, solitario, con y sin expansión, bonos de garaje, Sandra amable, planificador, ajuste experto/retrasado) y comprueba tras CADA acción:
+
+| Comprobación | Regla del libro |
+|---|---|
+| Conservación de piezas (reserva + almacenes + reciclaje + jugadores + ensamblaje + mejoras + colegas) | Piezas fijas por tipo |
+| Marcadores de entrenamiento dentro de rango; garaje ≤ 5 coches | Tableros de jugador / entrenamiento |
+| Turnos usados ≤ turnos disponibles (base + banco) y ≤ tope de 4 | Fase de trabajo: «nunca más de 4 turnos al día» |
+| Costes empíricos por acción (reclamar 1/2/2/3, entrenar 1, aportar 1, Kanban 1, diseño 1…) | Reclamar coches: 1, 2, 2 y 3 turnos |
+| Máx. 4 coches tras el coche guía; ≤ 1 pieza igual por coche en ensamblaje | Pista de pruebas / Ensamblaje |
+| Reserva de cargadores 2+3n y sin cargador repetido | SpeedCharger |
+| Marcadores de certificación únicos; un trabajador por puesto | Certificación / selección |
+| Fin de partida solo con (ciclo ≥2 y semana ≥3) o (ciclo ≥3 y semana ≥2) | «Final del juego» |
+| PP nunca negativos (salvo solitario) y puntuaciones finales ≥ 0 | Puntos de rendimiento |
+| Siempre existe una acción legal; ninguna excepción; toda partida termina | — |
+
+Resultado: 200 partidas, 0 violaciones (ver cobertura en la salida de audit.js).
+Revisado a mano contra el libro: reglas de cargadores (5 habilidades, reserva, 1 por turno, 1 PP por coche), objetivos de fábrica (parejas por tipo, fichas 2/1/1), reunión al final del día, fin de reunión (2 cartas restantes → 1 a la mesa, robar 2), costes de reclamar.
+Pendiente de verificar con texto del libro: numeración de objetivos de certificación (2-5), «train2», rango Becario en solitario.
+
+## Niveles de la IA (src/evallv.js, 90 partidas c/u contra 1-3 jugadores aleatorios)
+Fácil 34 % (58 PP) · Medio 43 % (62 PP) · Difícil 57 % (73 PP): fácil < medio < difícil.
+
+## v0.3 — oráculos independientes (audit.js)
+200 partidas (49.720 acciones), 0 violaciones. Comprobado frente al reglamento (p.17-19, 24): evaluación de Sandra (criterios ≤2 / ≥2 nice, pérdida 1+(5−banco), tope PP≥0 salvo solitario, sandraAvoid), puntuación de fin de semana (mejoras del modelo + diseños probados por coche; marcador de semana), puntuación final (coches, banco, fichas+libros+vales, entrenamiento 1º, suma total, flag "probado" = mejorado con coche del modelo en garaje, fichas de Discurso gastadas ≤ disponibles).
+Pendiente de confirmar con imágenes (no hay texto): numeración de objetivos de certificación 2–5, regla Becario, columna Diseño en solitario, puntuación de reunión.
+
+## v0.5 — Verificación contra las texturas del mod (losetas de objetivos)
+- Losetas de objetivo de certificación del mod: numeradas 2, 3, 4, 5, cada una con ficha de discurso "1/2" → coincide con el motor (`mk()` elige 2 de [2,3,4,5]).
+- 15 losetas de objetivos finales (11 base + 4 expansión) leídas de las imágenes: condiciones y PP (6/7/8) coinciden con `FG` de data.js en todas (el orden impreso de las losetas difiere del índice interno, pero el contenido es idéntico).
+- Pendiente de verificación solo por icono: departamentos exactos de las losetas "certificado en X e Y".
+
+## v0.6 — Oráculo de acciones independiente (auditoría frase a frase)
+Reglas recalculadas desde el texto del libro (sin código del motor) y comparadas tras cada acción, en 200 partidas IA vs IA (47 288 acciones, niveles fácil/medio/difícil, 2–4 jugadores, solitario, con y sin expansión):
+- **Costes en turnos** (libro): Proveer 1; Seleccionar diseño 1 por diseño; Emitir orden Kanban 1; Recoger piezas 1; Recibir vale 1; Mejorar 1 (0 si es gratis por bonus); Reclamar coches 1/2/2/3 según posición; Deberes con libros 0; Reciclaje 0.
+- **Efectos:** formación +1 (tope), libro −1 y +1 de formación, vale +1, banco +1 por Kanban (neto de turnos banqueados gastados), diseño +1 en el escritorio, Recoger = todas las piezas posibles hasta llenar el almacén, Proveer mueve una pieza (o vale) al montaje, Reclamar devuelve el diseño, el modelo coincide con el coche de la pista, Mejorar ocupa 1 hueco y gasta pieza/vale.
+- **Coche guía** al terminar el turno = posición previa + coches reclamados + tarea de Sandra en I+D; marcador de reunión si cruza una raya.
+- Ya existentes: Sandra (puntos), puntuación de fin de semana, totales finales, conservación de piezas/diseños, rangos, un trabajador por puesto.
+**Hallazgo real corregido:** la tarea de Sandra en I+D («Advance the Pace Car 1 space») solo avanzaba el coche guía si había coches en la pista; el libro no pone condición. Ahora avanza siempre (y puede activar la reunión).
+**Falsos positivos del oráculo (ajustados con el libro):** Recoger está limitado por el almacén; el banco ganado con Kanban es neto de turnos banqueados pagados; los coches reclamados salen de la pista al terminar de reclamar, no en cada reclamación.
+**Prueba de mutación:** 4 errores inyectados (formación +2, coste de reclamar +1, vale sin ganancia, recogida parcial) → los 4 detectados.
+**Sin verificar por texto** (solo en imágenes de tablero/losetas o no incluido en el texto extraído): longitud de la pista (6/8/10), capacidad de almacén 5/6, coste del cargador, banco +2 del cargador 2, reglas de la expansión no presentes en el texto, dpto. exacto de losetas de certificación.
+Resultado: 0 violaciones en 200 partidas.
+
+## v0.7 — Verificación total con el oráculo (libro + guion del mod)
+Nueva fuente independiente: el guion global.lua del mod (cuenta de componentes, cargadores y premios por número de jugadores). Oráculo de preparación + conservación de componentes, 240 partidas mixtas + 60 solitario, 0 violaciones tras corregir:
+1. **Premios de entrenamiento:** el libro (paso 22) y el mod ponen 3 por departamento con 4 jugadores (el motor ponía 4); 2 con 2–3 jugadores; **1 en solitario** (el motor ponía 2).
+2. **Piezas:** el libro dice 60 piezas, 10 por tipo (el motor usaba 8 por tipo).
+3. **Componentes limitados** («All components are limited»): 16 libros y 11 vales en total; ya no se crean al ganarlos si no quedan en la reserva, y «Recibir vale» no se ofrece sin vales.
+4. Tarea de Sandra en I+D avanza siempre el coche guía (v0.6).
+Verificados sin cambios: cargadores 8/11/14 (guion), fichas de discurso de objetivos de fábrica 2p 1+1, 3p 2+1, 4p 2+2, solitario 1 objetivo por tipo con 1 ficha, 35 diseños (7 por modelo), 40 coches (8 por tipo), 3 tipos en reciclaje, 6 piezas en almacén, 15 PP, 1 vale, 1+4 fichas de discurso, mano de 3 (4 en solitario) y 2 Kanban, Lacerda empieza en la 2.ª casilla.
+Pruebas de mutación: 5 errores inyectados, 5 detectados.
+Pendiente (solo en imágenes/expansión): longitud de la pista 6/8/10, capacidad de almacén 5/6, costes de cargadores, textos de la expansión.

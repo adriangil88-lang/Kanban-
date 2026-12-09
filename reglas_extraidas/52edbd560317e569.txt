@@ -1,0 +1,596 @@
+                                                                                                                       A game for 1 to 4 players
+
+
+
+
+                                                         SOLO RULES
+                                                             &
+                                                      REFERENCE BOOK
+                                  You have just been hired at the company. Your productivity will be measured and if it is lacking,
+                                  your employment will be immediately terminated. Sandra, your manager, has assigned two of
+                                  her best engineers to measure your productivity during your probationary period.
+                                  Please meet Mr Lacerda, the senior engineer and a man of great repute. He performs his tasks
+                                  well, and only after careful consideration. Also meet Mr Turczi, the junior designer. He is a quick
+                                  thinker, and even quicker to rush ahead with actions. Worst of all, they are both on record as
+                                  saying they thought you should not have been hired at all, so watch your step out there!
+
+
+
+
+Kanban EV Reference Book.indd 1                                                                                                              3/26/20 8:18 AM
+          SOLO RULES
+                                                                       In the following rules, “you” refers to the lone human player, while the 2 bots will be referred to
+          COMPONENTS                                                   individually by name: Mr Lacerda and Mr Turczi, and collectively as the Colleagues.
+
+
+
+                                                                       SETUP
+                                                                       Per form a normal 3-player setup for you                  • S et up only one random Factory Goal
+                                                                       (starting at 15 PP) and the Colleagues, with                 per type, with one Generic Speech
+                                                                       the following exceptions:                                    token on each. The Colleagues will
+          10 Plan cards                 18 Selection cards                • T he Colleagues do not use Player                      never achieve any Factory Goals.
+                                                                             boards, Locks, Per formance Goals,                  • P
+                                                                                                                                    lace only one random Award tile face
+                                          Mr Turczi     Mr Lacerda           or Kanban Order cards. They do not                    down above the final space of each
+                                                                             collect Part Vouchers, Books, or Generic              training track, with one Generic Speech
+                                                                             Speech tokens. They have a fixed                      token on top of each Award tile.
+                                                                             number of Speech tokens (which they                 • M
+                                                                                                                                    r Lacerda starts on the second space of
+                                                                             never spend or add to), as explained                  the training tracks. Mr Turczi and you start
+                                                                             under Meetings. They do not earn PPs or               on the first one as per the usual rules.
+                                                                             Banked Shifts.
+                                                                                                                                 • S eparate the “Reshuffle”
+                                                                          • D esignate a player area for each of the               Plan card and shuffle the
+          9 Difficulty cards            2 Colleagues and 10 discs
+                                                                             Colleagues, in which they will collect                 remainder together to
+                                        (5 per Colleague color)
+                                                                             Design tiles, Cars, Car Parts, and cards.              form a face-down deck.
+                                                                             Mr Turczi’s play area should be to the                 Lay 3 of them out in a
+                                                                             left of Mr Lacerda’s.                                  column face up, next to
+                                                                          • Take 4 random, upgradeable Designs                     the Game board. Then
+                                                                             from the Central stack, and place them                 add the “Reshuffle” card
+                                                                             in a stack between the two Colleagues’                 to the bottom of the deck.
+                                                                             play areas. Reshuffle the deck. These               • S huffle the Selection cards, and keep
+                                                                             Designs are shared between them.                       them in a face-down deck next to the
+          2 Certification markers       1 Solo Player aid
+                                                                          • You draw 4 Per formance Goal cards                     Plan deck.
+          (1 per Colleague color)                                            during setup instead of 3.
+
+
+                                  Department
+
+
+                                                                                                                                                 GAME PLAY
+                                                      Mr Lacerda
+           Mr Turczi                                  Action
+           Action
+                                                       Green
+                                                       Banner
+                                                                       After setup, per form the following steps,             PRODUCTION POINTS
+                                                                       which replace the normal “New Employee
+                                                                                                                              Whenever one of the Colleagues would gain
+                                                                       Orientation” procedure:
+                                                                                                                              PP, you lose PP instead. It is possible for you to
+                                                                          • Take the Design tile on the top of the           go below 0 PP.
+                                                                             Central stack, and one Car Part from
+          End of day                                                         the supply corresponding to the type
+                                                                             not present in the Logistics department,
+                                                                             and place them on your Player board.             ON YOUR TURN
+                                                                          • P lace your Certification marker on one          Play your turn as normal with the addition that
+            Part to be used                                                  of the four spaces in the leftmost section       you must obey the 2-player rule that you may
+                                                                             of the Certification track, and receive          not move to the department corresponding
+                                                                             the benefit printed on that spot (if any).       to Sandra’s location. The Colleagues do not
+                                                                                                                              have this restriction.
+                                                                          • P lace Mr Turczi’s Certification marker on
+                                                           Plan card         the 3rd starting position (2nd space from
+                                                       to be chosen          the left), or the 4th if you selected the 3rd.
+                                                                                                                              ON THE COLLEAGUES’ TURNS
+                                                                          • P lace Mr Lacerda’s Certification marker
+                                                                             on the 1st starting position, or the 2nd if      Whenever the Selection deck empties, simply
+                                                                                                                              reshuffle all discarded Selection cards, form a
+
+          CREDITS
+                                                                             you selected the 1st.
+                                                                                                                              new deck, and continue drawing as needed.
+ 2                                                                     Note: The Colleagues ignore the printed benefits of
+                                                                             the Certification track.
+          Game designed by Vital Lacerda
+          Solo mode designed by Dávid Turczi
+          Additional development and testing: Gary Perrin,
+          Jonathan Bobal, John Albertson, Xavi Bordes
+
+                                                                                                                                 These rules are compatible with all variants.
+
+
+
+Kanban EV Reference Book.indd 2                                                                                                                                               3/26/20 8:18 AM
+                                    DEPARTMENT SELECTION PHASE WORKING PHASE
+                                                                                                                                           When it’s a Colleague’s turn to work:
+          REFILL THE PLAN STEP                                             COLLEAGUE’S SELECTION
+                                                                                                                                               1. F irst they advance once on the training
+          Skip this step in the first Department Selection                 When it’s a Colleague’s turn to select a
+                                                                                                                                                   track of their current department;
+          Phase, as setup has already filled the column                    department:
+          to three cards.                                                                                                                      2. T hen per form some additional actions
+                                                                           1. Flip the top Selection card; 2. Take
+                                                                                                                                                   depending on the department. These
+          At the beginning of the Department Selection                     the indicated Plan card (top or bottom
+                                                                                                                                                   actions are noted on the Plan card
+          Phase, deal 2 Plan cards in a column below                       of the column); 3. Place both cards in
+                                                                                                                                                   chosen in the Department Selection
+          the remaining Plan card.                                         that Colleague’s play area; 4. Move the
+                                                                                                                                                   Phase.
+          If a Reshuffle card is drawn, put it in the                      Colleague’s Worker meeple to the location
+          discard pile, and continue drawing. When                         indicated on the Plan card, onto the top or
+          the column is filled with 3 cards, if there is a                 bottom workstation (bottom for Mr Lacerda;                          • T he Certified Lacerda rule: When
+          Reshuffle card on the top of the discard pile,                   top for Mr Turczi).                                                    Mr Lacerda works in a department
+          shuffle the discard pile and deck together                       If the selected department is not valid,                               where he is Certified (including
+          to form a new deck to be used in the next                        (i.e. the Colleague’s preferred workstation                            if Certification was achieved
+          Department Selection Phase.                                      is occupied, or if the Colleague is already                            that turn), he will also per form
+                                                                           in that department), they select the next                              the effects shown in the
+          If the deck runs out before the column is filled,
+                                                                           valid department cycling top to bottom.                                green banner depicted on the card.
+          immediately shuffle all cards in the discard pile
+                                                                           (Administration is after Design, and R&D is                            Otherwise, ignore the green banner
+          to form a new deck and continue drawing.
+                                                                           after Administration, etc.)                                            effects.
+                                                                                                                                               • Selecting Parts: Several actions will
+              Example:                                                                                                                         instruct you to choose a Car Part on
+              Th e Wo r k e r s a re in t he f ollowing dep a rt ment s: Mr Tu rc z i is in R& D (t o p ); S a ndra is in                      behalf of the Colleagues.
+              A sse m b ly; you a re in D e s ig n ( t op ); a nd Mr La c erda is in Administ ra t io n (b o t t o m). T he                      • T he first time a Colleague needs to
+              t h re e Pl a n c a rd s in t he c olu m n a re “ Design”, “ Lo gist ic s”, a nd “ Administ ra t io n”.                               select a Car Part during a turn, use
+                                                                                                                                                    the Part on the Selection card used to
+              It i s M r Tu rc z i’ s t ur n t o s e le c t a d ep a rt ment first . The flip p ed Selec t io n c a rd sho w s the                  pick his Plan card.
+              “ To p” Pl a n, s o Mr Turc z i wa nt s t o b e p la c ed in t he Design dep a rt ment , b u t c a nnot
+              ( as t h e t op wor k s t a t ion is oc c u p ied b y yo u ), so he is p la c ed in t he t o p w o rk st a t io n of               • T he second time a Colleague needs
+              A dm i n i s t r a t ion ( t he ne x t d e p a r t m ent ) inst ea d. Then, it ’ s Sa ndra ’ s t u r n a nd she moves                 to select a Car Part during a turn, use
+              t o L o gi s t ic s , t o t he t op wor k s t a t io n (t he first a v a ila b le sp a c e fo r her).                                 the Part on the Selection card used to
+                                                                                                                                                    pick the other Colleague’s Plan card.
+              Th e n i t ’s you r t ur n t o m ov e , a nd yo u ma y mo v e t o a ny o t her dep a rt ment ex c ep t
+                                                                                                                                                 • F or the third time onwards simply flip
+              L o gi sti c s ( b e c a u s e S a nd r a is t he re) a nd Administ ra t io n (a s it is fu ll).                                      the next Selection card, use its Part,
+              F i n al l y , it ’ s M r L a c e rd a ’ s t u r n a nd t he nex t flip p ed Selec t io n c a rd sho w s “ To p ” a gai n,            and then immediately discard it.
+              so o f t h e re m a ining t wo P la n c a rds Lo gist ic s is selec t ed. Ev en t ho u gh Sa ndra is t here                  Once both Colleagues have finished their Work
+              ( an d bl oc k ing L og is t ic s f or you ) , t he Co llea gu es do no t fea r Sa ndra , a nd Mr La c erd a i s             Phase for this day, discard both Plan cards
+              pl ac e d on t he b ot t om wor k s t a t io n o f Lo gist ic s.                                                             and both Selection cards that are in their play
+                                                                                                                                           areas into their respective discard piles.
+
+
+
+                                                                                                                                                      DEPARTMENTS
+                                  DESIGN                                                        LOGISTICS                                  are below the line. Refill Parts as shown by the
+                                                                                                                                           Kanban card according to normal rules, then
+                                                                                                                                           return the card to the bottom of the Kanban
+                                  Take the 2 tiles corresponding                                       r Lacerda will Issue
+                                                                                                      M                                    deck.
+                                  to Sandra’s location (R&D: 1st                                      a Kanban Order, then
+                                  column from left, Assembly:                                         Select Parts once (twice if
+                                  2nd column, Logistics: 3rd                                          certified).                          Selected Car Parts
+                                  column, Design: 4th column,                                          r Turczi will just Select
+                                                                                                      M                                    Choose a Part (using Selection cards): the
+                                  Administration: 5th column.                                         Parts once.                          Colleague removes all Parts of that type from
+                                                                                                                                           the warehouse, keeps 1 and discards the rest.
+                  r Lacerda, if Certified, also takes the
+                 M                                                                                                                         If no Parts of that type are available, select
+                                                                           Issue Kanban Order
+                 top tile from the Central stack (unless it’s                                                                              another. The Colleagues keep a maximum of 6
+                 empty).                                                   Flip the top card of the Kanban deck, place                     Parts between them; if they gain a 7th, reduce
+                                                                           it in its space with the 2 symbols for the same                 down to 6 by discarding the type that is lowest
+          Upgradeable Design tiles taken by either                         Part oriented to align with the matching                        on the Upgrade Value track (if tied, select a
+          Colleague are placed at the bottom of their                      warehouse (i.e. double Battery or Autopilot                     tied Part at random). The Parts they keep will              3
+          shared Design stack.                                             at the top; double Body or Electronics at the                   score them PP in Final Scoring.
+          Non-upgradeable tiles are immediately                            bottom). Then, if Sandra is in R&D, Assembly
+          returned to the bottom of the Central stack                      or Logistics, shift the card so that 4 symbols
+          instead, and the Colleagues score 2 PP per                       are above the line; if Sandra is in Design or
+          such tile returned.                                              Administration, shift the card so that 4 symbols
+
+
+
+
+Kanban EV Reference Book.indd 3                                                                                                                                                               3/26/20 8:18 AM
+                                  ASSEMBLY                          stack, then flips that tile to show its Upgraded
+                                                                    Design, and places it in their play area.
+                                                                    Then, advance the value of the Car Part (as
+                                                                                                                        END OF DAY
+                                      Mr Lacerda will Provide a     usual), and the Colleague gains PP equal to         If (and only if) the one remaining Plan card
+                                      Needed Part once (twice if    the new value of the Part (or 6 PP, if the value    has one or more Parts depicted at the bottom,
+                                      certified).                   was already 6 PP).                                  choose another Part by flipping a Selection
+                                                                                                                        card. If the Part from the Selection card forms a
+                                                                                                                        valid Recycling pair with a Part on the Plan card
+                                      Mr Turczi will Provide a      Claim Cars                                          (i.e. one is present in Recycling, and the other
+                                      Needed Part once.                                                                 one isn’t), make the swap; otherwise Recycling
+                                                                    The Colleague simply takes (and keeps) the          doesn’t change. If there is more than one valid
+          When Providing a Needed Part, first empty                 selected Car. They do not require Designs for
+          any full Assembly spaces, then use the                                                                        Recycling pair, you choose which to swap.
+                                                                    this. If there are no Cars on the Test track, the
+          Selection cards to choose a Car Part. In the              action is lost.
+          unlikely event that such a Part is not available
+          in the supply, select another one.
+          Select the Car corresponding to Sandra’s                                                                      END-OF-WEEK
+          position (R&D: Concept, Assembly: SUV,
+          Logistics: City, Design: Truck, Administration:
+          Sports).
+                                                                                     ADMIN                              The Colleagues score 2 PP for each Upgraded
+                                                                                                                        Design tile they have. These tiles are then
+                                                                                         Mr Turczi advances             removed from the game (and so will not be
+          If it is permitted under the usual rules to
+                                                                                         on one department’s            scored again at the end of the next Week).
+          provide that Part for the chosen Car, place
+                                                                                         training track: the one
+          one from the supply. If it is not permitted,
+                                                                                     corresponding to Sandra’s
+          choose the next Car, cycling to the right
+                                                                                     location (this might mean
+          (Sports Car is followed by Concept Car). If it is
+                                                                                     Administration gets advanced
+          not permitted to provide the Part for any Car,
+          the action is lost.
+                                                                                     twice if Sandra is also in
+                                                                                     Administration).
+                                                                                                                        MEETING
+                                                                          r Lacerda does the same, but if
+                                                                         M                                              In Certification track order, per form the
+          Important: The Colleagues must still provide any Up-           certified, he does it twice.                   Meeting as normal, with the following changes:
+          graded Parts for a given Car first, so this might mean                                                        Colleagues don’t play Per formance Goals, and
+          certain placements are not permitted.                                                                         nor do they interact with yours.
+                                                                    Certifications and Advanced training
+                                                                                                                             Mr Lacerda has a number of Generic
+                                                                    These rules apply whenever the Colleagues
+                                                                                                                             Speech tokens equal to number of the
+          Then, when the Cars move through the                      advance on training tracks:
+                                                                                                                             meeting (1, 2, 3, or 4). He picks cards to
+          Assembly line and a choice needs to be made                  • If a Colleague becomes certified in a         place Speech tokens on from left to right, starting
+          between arrows, Mr Lacerda moves the Cars                       department, advance their Certification       from the leftmost card (and skipping cards
+          from top to bottom, or bottom to top before                     marker on the Certification track as          that are already full) and scores the maximum
+          moving left, while Mr Turczi always moves left                  follows:                                      available multiplier for each such card.
+          (where it is possible to choose).
+                                                                         Mr Lacerda places his Certification                  Mr Turczi always takes exactly 3 Generic
+          If a Car is moved off the end of a conveyor,                   marker on the 1st space in the next                  Speech tokens. He picks cards to place
+          the Colleague gains the PP, and in addition if                 section, or the 2nd if your marker is                Speech tokens on from right to left,
+          the Car matches a Demand tile the Colleague                    already on the 1st.                            starting from the rightmost card (and skipping
+          gains another 1 PP and discards a Generic                                                                     cards that are already full) and scores as if he
+          Speech token from the corresponding                            Mr Turczi places his Certification marker on
+                                                                         the 3rd space in the next section, or the      had a single multiplier for each such card.
+          Demand tile.
+                                                                         4th if your marker is already on the 3rd.      If the Colleagues were unable to place all of
+                                                                    The Colleagues ignore any printed benefits on       their Speech tokens (due to cards being full),
+                                                                    the Certification track.                            return any remaining tokens to the supply
+
+                                  R&D                                  • If either Colleague reaches the final
+                                                                          space on a department’s training track
+                                                                                                                        After the meeting, you must play 2 of your
+                                                                                                                        remaining 3 Per formance Goal cards, add 2
+                                                                                                                        randomly drawn from the deck, shuffle them
+                                                                          before you do, the Speech token is
+                                        r Lacerda will Upgrade
+                                       M                                  discarded and they score 1 PP. The            together and lay them out randomly to create
+                                       a Design once (twice if            Award is ignored by the Colleagues, and       new Goals for the next meeting, then redraw
+                                       certified), then Claim the         can still be obtained by you.                 back up to 4 Per formance Goal cards.
+                                  Car immediately following the
+                                  Pace Car, if there is one.
+                                 Mr Turczi will Upgrade a           Scoring for training tracks
+                                 Design once, then Claim
+                                 the Car with the highest
+          PP value (Concept > Sports > Truck > SUV >
+                                                                       • T he first player (you or a Colleague) to
+                                                                          get certified in a department gains 2 PP.
+                                                                                                                        FIRING
+          City), regardless of its position.                           • T he first player (you or a Colleague) to     If, after an End-of-Week scoring, a Meeting, or
+                                                                          reach the final space on a training track     Final Scoring, you’re at or below 0 PP, you are
+ 4                                                                        gains 3 PP.                                   fired, and lose the game immediately! If this
+          Upgrade a Design                                                                                              does not happen on any of these occasions,
+                                                                       • F inal scoring for training tracks also
+                                                                                                                        you win and may go on to discover your final
+          The Colleague per forms the upgrade (using                      changes (see next page).
+                                                                                                                        rank. Record your final score to keep track of
+          a Car Part from the supply) corresponding                                                                     your achievements!
+          to the tile on the top of their shared Design
+
+
+
+
+Kanban EV Reference Book.indd 4                                                                                                                                          3/26/20 8:18 AM
+          END OF GAME &                                      RANKS                                           INCREASING
+          FINAL SCORING                                      1.MUSK-A-TIER
+                                                               • E ither 5 Cars of one Model and 6 Tested
+                                                                                                             THE DIFFICULTY
+          At game end first per form your own Final               Designs of the same Car Model OR 5         Before starting the game, shuffle the 9
+          Scoring the same way you would in a                     different Cars and at least 1 Tested       Difficulty cards, and select 2 of them to
+          multiplayer game, including spending                    Design for each Car Model.                 play with. Alternatively you may choose
+          left-over Speech tokens for endgame                  • D uring the game, your per formance        any number of them to play with instead of
+          achievements, but with the following instead            never reached 20 PP, but after Final       selecting randomly.
+          of step 5:                                              Scoring you finished with 50 PP or more.
+               • F or each department’s training track on
+                  which you are furthest ahead (with ties                                                             1. C ertified Lacerda: Mr Lacerda
+                  broken in order of the markers from top                                                                 uses “if certified” options on
+                  to bottom, as usual), earn 5 PP.
+                                                             2. THE CEO                                                   the actions even before getting
+                                                               • 50 PP or more after Final Scoring                        certified.
+                                                               • 5 different Cars
+          The Colleagues then score for the following:
+                                                               • Tested Designs that have a total value              2. C ushy Speech: Speech tokens
+               • 5 PP per training track on which either         or 30 PP or more
+                 of them are furthest ahead;                                                                              acquired by the Colleagues
+                                                               • 8 or more Banked Shifts                                  (in Assembly and at the top of
+               • 2 PP per Design tile (both Upgraded                                                                     training tracks) score 2 PP, instead
+                 in their play areas, and in their shared      • 5 Certifications                                         of 1 PP.
+                 Design stack);
+               • 2 to 6 PP per Car they kept (based on                                                               3. C ertified Advantage: Colleagues
+                 the Cars’ endgame value);                   3. FACTORY MANAGER                                           score the PP shown on the
+                                                               • 30 PP or more after Final Scoring                        Certification track, plus 1 PP (or
+               • 2 to 6 PP per Car Part they collected,                                                                  2 PP if “Cushy Speech” is also in
+                 equal to the value of that Car Part.          • 3 or more Cars                                           play) per Generic Speech token
+          F or each PP they score, decrease your PP           • Tested Designs that have a total value                  they’re due.
+           instead, as usual. If after this your score is         of 12 PP or more
+           positive, you have won the game! Refer to                                                                  4. P roductive Upgrades: If one of
+                                                               • 5 or more Banked Shifts                                  the Colleagues places a Part,
+           the Ranks list in the next column to see which
+           is the highest rank for which you’ve met all        • 4 or more Certifications                                 and it covers a PP bonus space,
+           the criteria.                                                                                                  the Colleague scores them (any
+                                                                                                                          other bonus is still ignored).
+                                                             4. ASSISTANT SUPERVISOR
+                                                               • 15 PP or more after Final Scoring                    5. O ptimized Upgrades: If one of the
+                                                               • 2 or more Tested Designs                                 Colleagues places a Part, and it
+                                                                                                                          covers a non-PP bonus space, the
+                                                               • 2 or more Banked Shifts                                  Colleague scores 1 PP.
+                                                               • 2 or more Certifications
+
+                                                                                                                      6. Increased Quotas: The
+                                                                                                                          Colleagues score one additional
+                                                             5. INTERN                                                    PP (3 PP total) per Upgraded
+                                                               • M ade it to the end of the game with 1                  Design they have during the End-
+                                                                  PP or more!                                             of-Week scoring.
+                                                               • 2 or more Tested Designs
+                                                                                                                      7. F orced Overtime: Whenever a
+                                                                                                                          Colleague would advance on a
+                                                                                                                          training track they already maxed
+                                                                                                                          out, they cancel one of your
+                                                                                                                          Banked Shifts instead, if any.
+
+                                                                                                                      8. K eeping up with the Colleagues:
+                                                                                                                          During End-of-Week scoring,
+                                                                                                                          besides the Colleagues scoring
+                                                                                                                          their Designs, they also score
+                                                                                                                          2/4/6/8 PP (at the end of the
+                                                                                                                          1st/2nd/3rd/4th week).
+                                                                                                                      9. T he Immediate Termination                  5
+                                                                                                                          Clause: If your PP reaches zero at
+                                                                                                                          any time (not just after a Meeting
+                                                                                                                          or End-of-Week scoring), you are
+                                                                                                                          immediately fired and have lost
+                                                                                                                          the game.
+
+
+
+
+Kanban EV Reference Book.indd 5                                                                                                                              3/26/20 8:18 AM
+                                      SPEEDCHARGER EXPANSION
+                                      This expansion provides players with a range of                 THE SPEEDCHARGER EXPANSION ADD-ONS
+                                      permanent special abilities that they may pay
+                                      Shifts to unlock.                                               6 Per formance Goal cards:
+          During setup, Place 2 + 3 Charger tokens per player in a supply next to                     Shuffle the cards into the Performance Goals deck, and proceed as usual.
+          the Game board. (14 Charger tokens in 4-player games, 11 Charger
+          tokens in 3-player games, 8 Charger tokens in 2-player games.)
+                                                                                                                                                                       4 PP for having
+          Each player receives 1 of the 4 Charging boards which is placed next                                          2 PP for each
+                                                                                                                                                                       a Charger token
+          to their Player board.                                                                                        Charger token
+                                                                                                       1                                           2-6                 in the depicted
+                                                                                                                        you have.
+          When working Shifts in Administration, you may spend 1 Shift to take                                                                                         position.
+          a Charger token from the supply and place it on a free space of your                                          (score up to 3×)
+                                                                                                                                                                       (score up to 1×)
+          choice on your Charging board. You can only take one Charger token
+          per turn. You cannot take this action if your Charging board is full.
+          At the end of the game, each Charger token on your Charging board                           4 Final Goals:
+          is worth 1 PP for each Car in your garages.                                                 Optionally use one of these in place of a Final Goal tile from the base game.
+
+
+              Example:
+              If y o u h a v e 3 C a r s a nd 4 C ha r g e r t o k ens, yo u sc o re 1 2 P P.
+
+                                                                                                           6 PP if you have at least 7                  8 PP if you have 4 Cars of
+          The available special abilities are:                                                                   Banked Shifts.                                different Models.
+                                                                                                           8 PP if you have at least 4                  7 PP if you have at least 3
+                                                                                                                 Charger tokens.                              Upgraded Designs for the
+                           Every time you work in R&D: you may upgrade 1 Design                                                                               same Part.
+                       1                                                                                   7 PP if you completed training
+                           with a Car Part from the supply.
+                                                                                                                 in at least 2 departments.              6 PP if you are Certified in
+                                                                                                                                                               Logistics and have a
+                           Every time you work in Assembly: you don’t have to                                                                                  Charger token in position 1.
+                       2
+                           provide Upgraded Parts before non-Upgraded Parts.
+
+
+                            very time you work in Logistics: you bank 2 Shifts instead
+                           E
+                       3
+                           of 1 when placing a Kanban card.
+                                                                                                           7 PP if you have at least                    7 PP if you have at least
+                                                                                                                 2 Parts Voucher tokens.                       2 Books.
+                           E very time you work in Design: when you take a Design
+                       4                                                                                   6 PP if you have Charger tokens              6 PP if you have Charger tokens
+                           from the Central stack, gain 1 Book.
+                                                                                                                 in positions 2 and 4.                        in positions 3 and 5.
+                                                                                                           8 PP if you are Certified in all 5           8 PP If you have at least 2
+                           Every time you work in Administration: you may work 1                                 departments.                                  Speech tokens on your
+                       5                                                                                                                                       player board.
+                           extra Shift.
+
+
+
+
+                             SPECIAL GARAGE BONUSES EXPANSION
+                       In this variant, each player starts               Place the tile in your 5th garage instead of the            When combining these with The Planner
+                       with a different bonus in their 5th               normal 5th Garage Bonus tile. Once you have a               (Variant 2 of the rulebook), you may only
+          garage. During setup, in turn order starting with              Car in the 5th Garage you can activate the tile,            choose the order of the 4 regular Garage
+          the last player on the Certification track, each               then flip it over. The tiles are described below.           Bonuses. The Special Garage Bonus must be
+          player chooses one Special Garage Bonus tile.                                                                              placed in the 5th Garage.
+
+                                                                        In a future turn, train                                                                 Avoid one of Sandra’s
+                             In a future turn                                                                      In a later turn you
+                                                                        once in 2 different                                                                     penalties (remove this
+                             Upgrade one Design                                                                    are allowed to spend
+                                                                        departments. If you get                                                                 tile during setup when
+                             from your Desk with a                                                                 up to 5 Shifts (instead
+                                                                        certified, proceed as                                                                   playing with the Nice
+                             Part from the supply.                                                                 of the usual 4).
+                                                                        usual.                                                                                  Sandra variant).
+ 6
+                             In a future turn take a                    Score the endgame                          Immediately place one of your Speech tokens (or a
+                             Design tile. Gain the                      value of the Car you                       generic one if you do not have any available) on top of
+                             benefit, if any.                           placed in this garage.                     this tile. Once you use it in a Meeting flip the tile.
+
+
+      The expansions described above are part of the Kickstarter campaign, not a part of the base retail game. They are available for purchase at eagle-gryphon.com and at your usual game store.
+
+
+
+Kanban EV Reference Book.indd 6                                                                                                                                                               3/26/20 8:18 AM
+                                                 FINAL GOALS
+                                   Spend 1 Speech token per achievement you wish to score on the Final Goal tile. Each player may score each
+          achievement on the tile once (more than one player can score the same achievement). You may use Generic Speech tokens.
+
+
+
+
+               7 PP if you have at least 3 Cars         8 PP if you have 5 Cars.            8 PP if you have at least 4 Cars      6 PP if you have at least 7
+                     of the same Model.                  6 PP if you have at least 4              of different Models.                    Banked Shifts.
+               6 PP if you have Upgraded                      Upgraded Designs.              7 PP if you have at least 3           8 PP if you have at least 3 Books
+                     Designs for at least 3              7 PP if you are Certified in 4            Upgraded Designs for the              on your Player board.
+                     different Parts.                          departments.                         same Part.                       7 PP if you Completed training
+               8 PP if you are Certified in all 5                                            6 PP if you are Certified in                in at least 2 departments.
+                     departments.                                                                   Logistics and Assembly.
+
+
+
+
+               8 PP if you have at least                8 PP if you have at least           8 PP if you have at least              7 PP if you have at least 2 Sports
+                     2 City Cars.                              2 SUVs.                             2 Trucks.                                Cars.
+               7 PP if you have at least 2              7 PP if you have at least 2         7 PP if you have at least 2            8 PP if you have at least 5
+                     Upgraded Designs for                      Upgraded Designs for                 Upgraded Designs for                    Upgraded Designs.
+                     Battery.                                  Drivetrain.                          Electronics.
+                                                                                                                                      6 PP if you are Certified in
+               6 PP if you are Certified in R&D         6 PP if you are Certified in        6 PP if you are Certified in                 Administration.
+                     and Assembly.                             Logistics and Design.                Assembly and Design.
+
+
+
+
+                                                                                              8 PP if you have 5 Cars of
+               8 PP if you have at least 2              7 PP if you have at least 3 Cars
+                                                                                                    different Models.
+                     Concept Cars.                             of the same Model.
+                                                                                              8 PP if you have Tested Designs
+               7 PP if you have at least 2              7 PP if you have at least 5
+                                                                                                   for at least 5 different Parts.
+                     Upgraded Designs for Body.                Tested Designs
+                                                                                              8 PP if you have completed
+               6 PP if you are Certified in R&D         7 PP if you are Certified in 3 or
+                                                                                                    training in only 0 or 1
+                     and Design.                               fewer departments.
+                                                                                                    departments.
+
+
+
+
+          IMPORTANT GAME ICONS
+                                  1 Immediate PP                    Specific department                  Design                                  Generic Speech
+
+
+
+                                  1 P P during
+                                                                    Certification                        Upgraded Design                         Part
+                                     Final Scoring
+
+
+
+                                  3 Workstation Shifts              Spend 1 Shift                        Tested Design                           Parts Voucher
+                                                                                                                                                                                   7
+
+                                                                    Take a car from                      Take a Design from
+                                  Bank 1 Shift                                                                                                   Book
+                                                                    the track                            the Central Deck
+
+
+
+
+Kanban EV Reference Book.indd 7                                                                                                                                           3/26/20 8:18 AM
+                             PERFORMANCE GOALS
+                             You must play one Peformance Goal card from your hand during a Meeting. You don’t have to place a Speech Token on it, but
+                             if you do both in the same turn your Speech Token must be placed on the Per formance Goal you played. After playing your
+                             Per formance Goal you can pass on following turns in the same Meeting. The Meeting ends when all players pass consecutively.
+
+
+
+                  CARD                      DESCRIPTION                  CARD               DESCRIPTION                     CARD              DESCRIPTION
+
+                                      2 PP for each Car in your                       4 PP for each Tested                              2 PP for each Book
+              1                       garages.                      15                Design you have.                 28               you have.
+                                      (score up to 3×)                                (score up to 2×)                                  (score up to 3×)
+
+
+
+
+                                      3 PP for each different                         2 PP for each Part                                3 PP for each department
+              2                       Car Model in your garages.   16-18              of these 2 types you have.       29               in which you are Certified.
+                                      (score up to 3×)                                (score up to 3×)                                  (score up to 3×)
+
+
+
+                                                                                      4 PP for each Car you
+                                      4 PP for each Car Model of                                                                        2 PP for each Part you
+                                                                                      have in any of these two
+            3-7                       this type in your garages.   19-21                                               30               have.
+                                                                                      garages.
+                                      (score up to 2×)                                                                                  (score up to 3×)
+                                                                                      (score up to 2×)
+
+
+
+                                      4 PP for each Upgraded                          4 PP for being Certified
+                                                                                                                                        2 PP for each Banked Shift
+                                      Design you have for this                        in the depicted
+            8-13                                                   22-26                                               31               you have.
+                                      Part.                                           department.
+                                                                                                                                        (score up to 3×)
+                                      (score up to 2×)                                (score up to 1×)
+
+
+
+                                                                                                                                        3 PP for each Speech token
+                                      2 PP for each Upgraded                          2 PP for each Design
+                                                                                                                                        you still have on your Player
+             14                       Design you have.              27                on your player board.            32               Board.
+                                      (score up to 3×)                                (score up to 3×)
+                                                                                                                                        (score up to 3×)
+
+
+
+
+          CERTIFICATIONS
+                                   RESEARCH & DEVELOPMENT (R&D)                                                  ASSEMBLY
+                                   Once you are certified in this department, remove the                         Being certified in Assembly unlocks the 5th garage
+                                   Lock from your Double-Upgrade tile on your Player board.                      space on your Player board. Although this garage
+                                   You now have a one-time ability to double-upgrade a                           is unlocked by being certified in Assembly, you only
+                                   Design whenever you complete the Upgrade a Design                             gain the benefit of it when you park a Car in there.
+                                   task (page 15 of the rulebook).
+
+
+                                 LOGISTICS                                       DESIGN
+                                   • You can store 1 additional                    • You can store 1 additional                      ADMINISTRATION
+ 8                                                                                                                                     Becoming certified in
+                                      Car Part on your Player                         Design on your Player board.
+                                                                                                                                       Administration allows you to
+                                      board.                                        • You may complete the                            have 1 additional Speech
+                                   • Y
+                                      ou may complete the                             Select an Advanced                              token on your Player board.
+                                     Receive Parts Voucher task                        Design task (page 10 of the
+                                     (page 11 of the rulebook).                        rulebook).
+
+
+
+
+Kanban EV Reference Book.indd 8                                                                                                                                       3/26/20 8:18 AM
+

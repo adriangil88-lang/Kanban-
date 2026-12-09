@@ -1,0 +1,1616 @@
+                                                                                                                                         A game for 1 to 4 players
+
+
+
+
+                                                                       RULEBOOK
+                          Kanban (the Japanese word for billboard) is the name for a scheduling system that supports
+                              an efficient assembly line, just-in-time production, and a smooth workflow process.
+                         Electric Vehicles (EVs) have become more common since                You must make shrewd use of the recycling facilities and the
+                         2014. EVs are the future of the automobile industry. They are        limited factory supplies in order to appropriate parts when
+                         superior vehicles due to being more efficient, easier to maintain,   the suppliers come up short. Because the factory must run
+                         cleaner, and cheaper to run. They are computerized machines          at optimum efficiency, production doesn’t wait for you, or for
+                         that use AI to improve safety and in the near future will            mistakes to be rectified.
+                         provide autonomous driving. They receive software upgrades
+                                                                                              Kanban is a game that focuses on resource and time
+                         during their lifetime and are constantly improving, unlike their
+                                                                                              management that puts you in the driver’s seat of an entire
+                         traditional combustion engine counter parts, which start to
+                                                                                              production facility, racing for factory goals and the highest level
+                         become obsolete as soon as you begin using them.
+                                                                                              of promotion. You will earn Production Points (PP) for performing
+                         Over the course of the game, players take on the role of rookie      various actions in the game, and the player with the most PP at
+                         employees, trying to secure their career. You need to manage         the end of the game is declared the winner.
+                         suppliers and supplies, improve and innovate automobile
+                                                                                              Sandra, the factory manager, will review your performance and
+                         parts, and get your hands greasy on the assembly line in order
+                                                                                              keep the factory on tempo.
+                         to boost production and impress the factory manager.
+
+
+
+
+Kanban EV Rules.indd 1                                                                                                                                              3/26/20 8:12 AM
+          TABLE OF CONTENTS
+           Components                          3     Golden Rules                                   9     Task: Collect Car Parts        11     End-of-Week Scoring        19
+           Game Setup                          4      Gaining Books, Parts Vouchers,                      Task: Receive Parts Voucher    11     Meetings                   19
+           Player Setup                        6                      and Banked Shifts             9    Assembly Department             12      Scoring Per formance Goals 20
+           New Employee Orientation            7      Generic Speech Tokens                         9     Task: Provide a Needed Part    12      End of the Meeting        21
+           Game Structure                      7     Departments and Tasks                          10   R&D Department                  14     End of the game            21
+             Department Selection              7     Design Department                              10    Task: Claim Cars               14     Variants                   22
+             Work Phase                        8      Task: Select a Design           10                  Task: Upgrade a Design         14     2/3-Player Rules           23
+           Training and Certifications         8      Task: Select an Advanced Design 10                 Administration Department       16     Changes in this edition    23
+             Homework                          9     Logistics Department                           11   Factory Goals                   16     Sandra’s Tips              23
+             Advanced Training                 9      Task: Issue Kanban Order                      11   Sandra, the Factory Manager     17     Final Scoring              24
+
+
+
+                “So, you’re what I’ve been sent to work with. Hmph. I am Sandra, the factory manager and you will be answering
+                to me for as long as you remain employed here. Due to your… substandard… education, I expect you to take
+                advantage of the company on-the-job training, so you can become competent with each department’s
+                operations. I will be checking on your progress in a different department each day. You don’t want to be the one
+                who hasn’t done your homework — and you’d better not let your other responsibilities slip, either. Such infractions
+                will be registered in your permanent record. Think of it as a little incentive.” — Sandra
+
+
+
+
+          CREDITS
+          Many thanks to all playtesters: Alexandre Bezerra, Alexandre Garcia, Álvaro Santos,             Game Design: Vital Lacerda
+          António Lobo Ramos, André Pereira, António Vale, Becca Morse, Carla Pereira, Carlos
+          Ferreira, Carlos Tomás, Carolina Valença, Chris Zinsli, Cristina Antunes, Cyril Santos,
+                                                                                                          Game Art: Ian O’Toole
+          Daciano Resende, Elsa Romão, Emanuel Santos, Filipe Nunes, Firmino Martinez, Gonça-             Graphic Design & 3D Illustrations: Ian O’Toole
+          lo Moura, Ian O’Toole, Inês Lacerda, Inês Santos, Inês Cantoneiro, João Pedro Luís,
+          João Pinto, João Madeira, João Monteiro, João Tereso, João Silva, José Almeida,
+                                                                                                          Rulebook & 3D Illustrations: Vital Lacerda
+          José Carlos Santos, José Luís, José Luís Gama, Lucinda da Fonseca, Luís Evangelista,            Solo Game: David Turczi
+          Luís Costa, Malcolm King, Marco Chiappa, Mónica Meireles, Mónica Silvério, Nuno
+                                                                                                          Game Developer: Paul M. Incao
+          Silva, Nuno Cordeiro, Paul Grogan, Paula Cunha, Paulo Duque, Paulo Renato, Pedro
+          Branco, Pedro Chuva, Pedro Freitas, Pedro Sampaio, Pedro Silva, Rafael Duarte, Rafael           English Rules Writing: Paul Grogan, Vital Lacerda
+          Pires, Rodrigo Dias, Ruben Rodrigues, Rui Malhado, Rui Barata, Rui Barreiro, Sandra
+                                                                                                          English Rules Editing: Paul Grogan
+          Sarmento, Sandrina Fernandes, Sérgio Martins, Sérgio Neves, Sgrovi, Shay Rickman
+          Sílvio Carvalho, Sofia Passinhas, Stephen M. Buonocore, Stephen Rogers, Susanne Zinsli,         Official Rules Video: Gaming Rules!
+          Tiago Duarte, Vasco Chita, Vitor Pires and Grupos de Lisboa, Leiria, Aveiro, Porto, the
+                                                                                                          Proofreading: Chris Spath, Ori Avtalion
+          Columbus Area Boardgaming Society, and Arcádia Lusitana.
+                                                                                                          Project Managers: Randal Lloyd, Rick Soued
+
+
+          A huge thank you to: Bruno Valério, Catarina Lacerda, Christopher Incao, David                  For support, email us at: customer-service@eagle-gryphon.com
+          Dagoma, Duarte Conceição, Hélio Andrade, Hugo Elias, João Palmeira, Jorge Graça,
+          Nathan Morse, Paul M. Incao, Paulo Lacerda, Pedro Almeida, Ricardo Almeida, Ricardo             LIKE us on Facebook: www.facebook.com/Eagle-Gryphon-Games
+          Gama. These guys played all versions of this game undetermined times. Without all of            FOLLOW us on Twitter: @EagleGryphon
+          these people this game would not have been possible.
+ 2                                                                                                        © 2020 Eagle-Gryphon Games, 801 Commerce Drive,
+                                                                                                          building #5. Leitchfield, KY 42754, All Rights Reserved.
+          All my love to my beautiful daughters Catarina and Inês and to my muse and greatest
+          friend, my wife Sandra for all their ideas, patience, support, and inspiration.
+                                                                                                          www.eagle-gryphon.com
+
+
+
+
+Kanban EV Rules.indd 2                                                                                                                                                       3/26/20 8:13 AM
+          COMPONENTS
+
+
+
+          1 Game board                          Rulebook and Reference             4 Player boards               24 discs (6 per player color)    4 Worker meeples
+                                                book                                                                                              (1 per player color)
+                                                                                     Upgraded
+
+
+
+
+                                                                                                       locked
+
+          4 Certification markers               4 Banked Shift markers             4 Double-Upgrade tiles        20 player Locks (5 per player)   4 Player Aid sheets
+          (1 per player color)                  (1 per player color)               (1 per player)                                                 (1 per player)
+
+
+
+
+          20 Speech tokens                      23 Generic Speech tokens           1 Sandra meeple               1 Production Cycle marker        1 two-sided Sandra
+          (5 per player color)                                                     1 Week marker                 1 Meeting marker                 Reference tile
+                                                     Concept, Sports, Truck,
+                                                                                                      Double-
+                                                                                                      -Upgrade
+                                                                                                      Side
+
+
+
+
+                                                                                       Front
+                                                              SUV and City
+
+          1 two-sided Test track overlay        40 Cars (8 per type)               6 Car Part Value markers      60 Car Parts (10 per type)       16 Book tokens
+          1 Pace Car                                                                                                                              11 Parts Voucher tokens
+
+                               e tile                             e tile
+                           spac                               spac
+                    Lock                               Lock                                                                                         design
+
+                                                 Back
+             Back                               with star
+
+                                        Front                              Front                                                                                        Upgraded
+                                                                                                                                                                        design
+
+
+          20 Basic Garage Bonus tiles           20 Expert Garage Bonus tiles       12 Kanban Order cards         32 Performance Goal cards        35 Design tiles
+          (5 per player color)                  (5 per player color)                                                                              (7 each in 5 different Models)
+
+
+
+
+                                                                                                                                                                                            3
+
+
+
+          12 Factory Goal tiles in 3 groups     5 Demand tiles                     20 Award tiles                11 Final Goal tiles              4 Banked Shift Reminder
+                                                                                                                                                  tokens (1 per player)
+
+
+
+
+Kanban EV Rules.indd 3                                                                                                                                                             3/26/20 8:13 AM
+          GAME SETUP                                          Note: All components
+                                                              are limited.
+          1. Place the Game board in the middle of
+             the table.
+          2. Place the Sandra
+             Reference tile in the                                                        1
+             appropriate space. Use
+             the side with the red
+             stripe.                                                                                              6                                      22
+          3. P lace the Car Parts next to the Game
+              board in a supply. Choose 3 different
+              types at random and place them in the                                                5C                       9
+              appropriate spaces in Recycling.                            3
+          4. Put the Parts Vouchers and Books next to                                                                  8
+             the Game board in a supply.
+          5. Separate the Factory Goals into 3 stacks
+             depending on their type. From each stack,                                                             7
+             choose 2 Factory Goals at random.
+                                 Place the Certification                                      5B
+                                 Goals face up in the
+           5A                    matching numbered
+                                 spaces above the
+                                 Certification track (5A).
+                                 Place the others face                                                                                                  22
+                                 up on the appropriate
+                                 spaces of the Game
+                                 board with the tile with
+            5B                   the lower number of                                           11                               10
+                                 icons on the top space
+                                 and the other one on                 4
+                                 the bottom (5B/5C).
+                                 Return the unused
+                                 Factory Goals to the box.
+                                 Then, place 2 Generic
+           5C                    Speech tokens on each                                                                          5A                           5A
+                                 Factory Goal (a total of
+                                 12 Speech tokens).
+               3 -players: P
+                             lace 2 Generic Speech tokens
+                            on the Factory Goal with the
+                            lower number of each pair;                                         3
+                            Place 1 on the Factory Goal
+                            with the higher number.
+               2
+                -players: P
+                            lace 1 Generic Speech token       These are the setup rules for a 4-player game. Changes for a 2-player and 3-player game
+                           on each Factory Goal.               are noted where appropriate .
+
+
+
+               RESEARCH & DEVELOPMENT SETUP:
+          6. 3-players: Cover the Test track
+             printed on the Game board
+             with the Test track overlay
+             depicting 3 people.
+               2 -players: As per 3-players,
+                but use the side depicting 2                        DESIGN SETUP:                                          ASSEMBLY SETUP:
+                people.
+          7. Place the Car Part Value markers face           10. Shuffle the Design tiles and place 1 at         12. Place 1 Car of each color in the matching
+             up on the leftmost space of the Upgrade             random, design-side up, in each of the              color spaces, facing left.
+             Value track.                                        rightmost 8 spaces.                             13. Place another Car of the same color on
+          8. Place the Pace Car in either of the striped     11. Place the rest of the Design tiles face up in       the yellow plate to the left of each Car
+ 4           spaces on the track, facing counter-                three stacks of 9 tiles each on the leftmost        just placed.
+             clockwise.                                          spaces. The leftmost stack is the Central       14. Put all other Cars next to the Game board
+          9. Place the Meeting marker and the                    stack and the other two stacks are the First        near the Assembly department so that
+             Production Cycle marker on the indicated            Office stacks.                                      all players can clearly see the number of
+             spaces.                                                                                                 each remaining.
+
+
+
+
+Kanban EV Rules.indd 4                                                                                                                                          3/26/20 8:13 AM
+                                                                                                                 ADMINISTRATION SETUP:
+
+                                                                                                            18. Shuffle the Per formance Goal cards and
+                                                                                                                place 4 at random face up on the spaces
+                                             16                                                                 of the Meeting room. Place the rest of the
+                                                                                                                Per formance Goals face down in a deck
+                                                                                                                next to the Game board.
+                                                                                                            19. Choose a Final Goal tile at random and
+               2                    15                                                                          place it in the appropriate space at the
+                                                                                                                bottom of the room. Return all other Final
+                                                                                                                Goal tiles to the box.
+                              22                                                                            20. Place the Week marker on space of the
+                                                                                                                Week track.
+                                                   13             12                       14               21. Place Sandra at her desk.
+
+
+                                        15                                                                  FOR EACH DEPARTMENT:
+
+                                                                                                            22. Shuffle the Award tiles and randomly place
+                               22                                                                               3 face down above the final space of the
+                                                                                                                training track in each department, then
+                                                                                                                place 1 Generic Speech token on top of
+                                                                                  17                            each of the Award tiles stacks. Put the
+                                                                                                                remaining Award tiles back in the box.
+
+
+
+
+                                   22
+
+                                                                           18
+                                                                                                               2-3 players: P
+                                                                                                                             lace only 2 Award tiles per
+                                                                                                                            department.
+
+
+               21                            20                              19                             CAR PARTS
+                                                                                                                    Motor, Autopilot System, Battery.
+
+
+
+
+                                                                                                                        Body, Electronics, Drivetrain.
+
+
+                                                                                                            DEPARTMENT NAMES AND SYMBOLS
+                                                                    LOGISTICS SETUP:
+
+          15. Shuffle the 5 Demand tiles and place 1 at     17. Shuffle the Kanban Order cards and            RESEARCH &                         ASSEMBLY
+              random face up in each of the 2 spaces            place them face down next to the Game         DEVELOPMENT
+              near the end of the line. Place a number of       board. Reveal the top card of the deck        (R&D)
+              Generic Speech tokens next to each tile as        and place all 6 depicted Car Parts in the
+                                                                corresponding warehouse spaces. Then,                                                                 5
+              indicated on the bottom right of the tile.                                                                                         LOGISTICS
+                                                                return the card face down on the bottom
+          16. Place the remaining Demand tiles face                                                           DESIGN
+                                                                of the deck.
+              down in a stack next to the Game board
+              near the Assembly department.                                                                                                     ADMIN
+
+
+
+
+Kanban EV Rules.indd 5                                                                                                                                       3/26/20 8:13 AM
+             a.
+
+
+                                     a.
+                                                                                         c.                         g.
+
+
+
+
+                                     b.                                             f.
+                                                                                                    d.
+
+                                                                                                                    h.
+                                                                                              e.
+
+
+
+
+                         PLAYER SETUP
+             c.
+                         Each player per forms the following steps:
+                          a. C hoose a color and take a matching Player board, Basic Garage Bonus tiles, Worker
+                              meeple, Speech tokens, Banked Shift Reminder token, Banked shift marker, discs and
+                              Certification marker in that color.
+                          b. P lace 1 of your Speech tokens in an empty slot on your Player board and the rest of them
+                              next to your Player board.
+                          c. P lace your Basic Garage Bonus tiles face up on your garages. The order does not matter
+                             except for the one depicting a padlock which must be placed on your rightmost garage.
+                          d. Place a Double-Upgrade tile on the appropriate space on your Player board.
+                          e. P lace a Lock on each of the 5 Lock symbols printed on your Player board and on the
+                              Double-Upgrade tile.
+             d.
+                          f. Take a Parts Voucher token and place it on the appropriate space on your Player board.
+                          g. Draw 3 Per formance Goal cards into your hand.
+                          h. Draw 2 Kanban Order cards into your hand.
+                          i. Place 1 of your discs on the starting space of each of the 5 department training tracks.
+                          j. Place your Banked Shift marker on the leftmost space of the Shift Bank.
+                          k. P lace your PP marker (your last disc) on space 15 of the Production Points (PP) track. Every
+                              time you gain PP move your marker forward on this track. If you lose PP move it backwards.
+
+
+
+
+              i.           j.                                                  k.
+
+
+
+
+ 6
+
+
+
+
+Kanban EV Rules.indd 6                                                                                                    3/26/20 8:13 AM
+          NEW EMPLOYEE ORIENTATION                                                                                           1
+
+
+          After setup, but before the game begins,                         Any Design can be taken, including one
+          per form the following steps:                                    from the top of one of the stacks. Place
+                                                                           each taken item in the appropriate
+               1. C hoose a start player at random.                       space on your Player board.
+                  Beginning with that player and in
+                  clockwise order, each player places                Note: During the game, taking a Design from the
+                  their Certification marker on an empty                    rightmost 4 spaces gives you a benefit. That
+                  space in the leftmost section of the                                                                      Choose a space.                 Get the benefit.
+                                                                            does not apply to this step.
+                  Certification track. When you place your
+                  Certification marker on a space with                   3. A fter all players have taken a tile, refill    2
+                  a depicted benefit, you immediately                        the empty Design spaces by sliding tiles
+                  receive that benefit.                                      to the right in order to fill the gaps and
+          Note: The order of the markers from right to left is             then filling any spaces that are still empty
+                  important for the next step and is also the turn           with tiles from the corresponding stack
+                  order for the first round of the game.                     (top First Office stack for the top row;
+                                                                                                                            Blue goes first, Orange last.   Take 1 Design and 1 Car Part.
+                                                                             bottom First Office stack for the bottom
+               2. In Certification track order (from right to               row). Do not replenish the Car Parts.
+                                                                                                                                                             3
+                   left), each player takes 1 Car Part from
+                   Logistics and 1 Design tile from Design.
+
+
+
+                                                                                                                            Place them on your board.       After all players have taken
+                                                                                                                                                            a tile, refill the display.
+
+
+
+          GAME STRUCTURE                                                                                                     1                              Logistics and Design
+                                                                                                                                                            Departments workstations.
+
+          The game is played over a series of rounds                 1. DEPARTMENT SELECTION PHASE
+          with each round representing one day of
+          work in the factory. Each day comprises two                In the first day of the game, each player
+          phases:                                                    in Certification track order (from right to
+                                                                     left) chooses an empty workstation in any
+               • D epartment Selection Phase: Players               department and places their Worker meeple
+                 take turns choosing a workstation in a              on the space, standing upright. Sandra is
+                 department in which they want to work.              already at her desk in Administration.
+               • Work Phase: In workstation order, players          In subsequent rounds, each player, in order
+                  use their Shifts to work and/or train in           from top to bottom, selects a different
+                  the department they chose. After the               department to the one they are currently in
+                  end of the Work Phase, before the end              and then places their Worker meeple on an
+                  of the day, there may be a Meeting.                empty workstation in that department. So
+          This process continues until there has been a              the choice you make in one day affects your
+          certain number of Weeks and Meetings and                   priority for choosing in the next day.                                                 Orange has 3 Shifts to work
+          after final scoring, the player with the most PP                                                                                                  in Assembly
+          is declared the winner.
+                                                                                                                                                            Orange is the first player;
+                                                                                                                                                            Purple is second;
+                                                                                                                                                            Yellow is third;
+                                                                                                                                                            Blue is the last player.
+                                                                                                                                       1
+
+                             “Company cross-training policy disallows employees from working in the
+                             same department for two consecutive work days.” — Sandra                                                 2
+
+
+                             Important: In a 2-player game, players cannot move to the department where Sandra is.
+                                         This is true even for Administration.                                                                                                                     7
+                                                                                                                                      3    4
+
+
+                             Sandra takes turns alongside the players, moving between workstations and
+                             working in them according to her own specific rules, described on page 17.                                                     Sandra at her desk
+
+
+
+
+Kanban EV Rules.indd 7                                                                                                                                                                    3/26/20 8:13 AM
+                                                                     2. WORK PHASE                                               Once you have completed
+                                                                                                                                 your Shifts, lay your Worker
+                                                                     In order of the Worker meeples from top
+                                                                                                                                 meeple down at its
+                                                                     to bottom, each player takes a turn to
+                                                                                                                                 workstation to indicate that
+                                                                     complete tasks. The number of Shifts you
+                                                                                                                                 your turn is over.
+                                                                     have to complete tasks is determined by
+                                                                     the workstation you chose (2 or 3 in all
+                                                                     departments except for Administration, where                When it is Sandra’s turn, she evaluates the
+                                                                     it is 1 or 2). Also, if you have any Banked Shifts,         department she is in and completes her tasks
+                                                                     you may spend some of those (by moving your                 (see page 17). The exception to this is the first
+                                                                     marker back on the Shift Bank track) in order               day of the game when Sandra is at her desk,
+                                                                     to work more; however you are never allowed                 dealing with paperwork.
+                                                                     to work more than 4 Shifts in one day.
+
+          Blue has 2 Shifts to spend in the Design department.                                                                   After all players have worked their Shifts,
+                                                                     Most tasks can be completed in a single                     check to see if there is a Meeting or if it is
+                                                                     Shift; however, a few take several Shifts to                the end of the week, and then the next day
+                                                                     complete.                                                   begins. This will be explained on page 19.
+
+
+
+
+                                                                       EXAMPLE
+                                                                       Blu e is w o rk ing in t he Design Dep a rtment and has 2 Shi fts to compl ete tas ks . She al s o
+                                                                       ha s 3 S hift s b a nk ed, so she c o u ld spend up to 2 of thos e to wor k more. She choos es to
+                                                                       sp end 1 Ba nk ed S hift a nd w o rk a t o tal of 3 Shi fts that d ay .
+
+          Blue spends 1 Banked Shift.
+
+
+
+
+                                                                                   TRAINING AND CERTIFICATIONS
+                                                                     Before explaining how each individual                       Each time you become certified in a
+                                                                     department works, there is something in                     department, per form the following steps:
+                                                                     common to all of them.
+                                                                     Each department has its own training track                       • D iscard the Lock from the corresponding
+                                                                     which indicates the current training level of                       section of your Player board (see
+                                                                     each player. When you work in a department,                         Reference book).
+                                                                     one of the tasks you can do is to undergo
+                                                                     training in that department. For each Shift                      • C hoose an empty space in the next
+                                                                     you spend on this task, move your marker to                         section of the Certification track
+                                                                     the next space, placing it on top of any other                      to where your Certification marker
+          Orange spends a shift in training and becomes certified.   markers already there.                                              currently is, move your marker to it, and
+                                                                                                                                         gain the benefit of that space.
+                                                                     Once you cross the arrow on a training track
+                                                                     of a department, you are considered to be                        • C heck to see if you have achieved a
+                                                                     certified in that department. This usually                          Factory Goal (see page 16).
+                                                                     unlocks something on your Player board and
+                                                                     gives some benefit within the department itself
+                                                                     (described in the rules of each department).
+
+
+
+
+ 8                                                                     EXAMPLE
+                                                                       Ora nge ha s ju st ga ined her first c erti fi cati on. Yel l ow got hi s fi r s t cer ti fi cati on ear l i er i n
+                                                                       t he da y, so o ne o f t he sp a c es in t he next s ecti on has al read y been chos en. Or ange
+          Orange moves to section 1 and gains a Parts Voucher.         c ho o ses t he sp a c e dep ic t ing a P a rts Voucher, pl aces her Cer ti fi cati on mar ker there,
+                                                                       a nd ga ins 1 P a rt s Vo u c her.
+
+
+
+
+Kanban EV Rules.indd 8                                                                                                                                                                       3/26/20 8:13 AM
+                           HOMEWORK                                                      ADVANCED TRAINING
+                           When working in a department, you                         Even after you are certified in a
+                           can also train by reading books on                        department, you may continue
+                           your own time, even if you didn’t                         to train until you reach the final
+                           spend any Shifts training.                                space on the track when you
+                                                                                     are classed as an Expert in that
+                                                                                     department. The first player
+                                                                        to become an Expert in each department
+          On your turn, when working in a department,                   gains the Generic Speech token on top of the
+          before or after spending your Shifts, you                     Award stack.
+          may return 1 or more Books to the supply to                   Also, when you become an Expert, secretly
+          move your marker one space forward on that                    look through all of the remaining Award tiles in
+          department’s training track per Book used.                    that department, choose one and return the
+          This does not cost any Shifts and it can be                   rest face down back to the space where they            Purple returns to the supply 2 Books from his Player board
+          done even if you have already spent all your                  came from.                                             to train twice.
+          Shifts for the day.
+                                                                        Award tiles give you an immediate benefit
+                                                                        and are then placed back in the box (see
+                                                                        Reference book for benefits).
+                                                                        All players reaching the final space can
+                                                                        choose one Award tile if there are still any
+                                                                        available.
+                                                                        At the end of the game, you will gain PP
+                                                                        based on your relative position on each
+                                                                        training track. Final scoring is explained on
+                                                                        page 24.
+
+
+
+              EXAMPLE
+              Pu rpl e i s wor k ing in t he D e s ig n d ep a rt ment a nd ha s a t o t a l o f 3 Shift s t o sp end. H e
+              de c i de s t o s p e nd 2 S hif t s c om p let ing t he t a sk s o f t ha t dep a rt ment a nd t hen 1 Shi ft   Since he was the first to reach the Expert space, Purple
+                                                                                                                               gains the Generic Speech token. Then he chooses 1
+              t rai n i n g . H e t he n a ls o us e s 2 B ook s t o t ra in t w ic e mo re.
+                                                                                                                               Award tile from those available, and receives its benefit.
+
+
+
+
+          GOLDEN RULES
+          GAINING BOOKS, PARTS VOUCHERS,                                                      GENERIC SPEECH
+          AND BANKED SHIFTS                                                                   TOKENS
+                                                                                              During the game, there are
+          During the game, there are a number of                                              a number of ways you can
+          ways in which you can gain Books and Parts                                          gain a Generic Speech
+          Vouchers.                                                                           token.
+
+          Whenever you gain either of these, place the                  Each time you do, return the Generic Speech
+          appropriate tiles to the side of your Player                  token to the supply and move one of your
+          board; you cannot use them on the turn that                   Speech tokens from the side of your Player
+          you gained them. At the end of your turn,                     board onto an empty space of your Player
+          move them onto your Player board.                             board. If all of the spaces are already filled,
+                                                                        place the Generic Speech token to the side of
+          There are also a number of ways of gaining                    your Player board instead (you will be able to
+          Banked Shifts. When you gain a Banked Shift,                  exchange them for your own Speech tokens               Yellow gains a Generic Speech token. He returns the
+          move your marker up the Shift Bank. Like                      after each Meeting; see page 19).                      Generic token, and places one speech token of his color
+          Books and Parts Vouchers, these cannot be                                                                            in an empty space of his Player board.
+          used on the turn that you gain them.                                                                                                                                                       9
+                                                                                                                               If Yellow didn’t have any free spaces, he would keep the
+                         Use your Banked Shift Reminder                                                                        Generic Speech token next to his Player board.
+                         token if you need to remember
+                         how many Shifts you had at the
+                         beginning of the turn.
+
+
+
+
+Kanban EV Rules.indd 9                                                                                                                                                                      3/26/20 8:13 AM
+                                                               DEPARTMENTS AND TASKS
+
+
+
+                                                                          DESIGN DEPARTMENT
+                            Designs are created here which can then be used in R&D to upgrade specific Parts and to move Cars into your garage for testing.
+
+                                                                          Other than training, there is only one              After you have finished spending your Shifts
+                                                                          other task that can be completed in this            here, slide all Designs in both rows to the right
+                                                                          department: Select a Design.                        to fill any gaps. Then, in each row, refill any
+                                                                          This task moves a Design from the Design            spaces still empty (from right to left) with tiles
+                                                                          department to your Player board. You will           from the First Office stack to the left of the
+                                                                          need Designs to complete tasks in the               respective row for each empty space. If the
+                                                                          Research & Development department.                  relevant First Office stack is depleted, refill
+                                                                                                                              empty spaces with Designs from the Central
+                                                                                                                              stack. If both are depleted, fill the top row first.
+
+                                                                                          TASK: SELECT A DESIGN               Note: You only refill Designs at the end of your turn,
+                                                                                                                                    after you have selected all the designs you
+          Orange is not allowed to take any designs from the 3 left-                      To take a Design to your Player
+                                                                                                                                    want to.
+          most stacks. For that she needs to be certified and take                        board, spend 1 Shift and
+          the Select an Advanced Design task.                                             per form the following steps:
+
+
+                                                                             1. C hoose one of the Designs on the            WELL-RESEARCHED DESIGNS
+                                                                                 rightmost 8 spaces for each Shift you
+                                                                                                                                                         If you take a Design
+                                                                                 spent. The Designs in the First Office and
+                                                                                                                                                         from one of the
+                                                                                Central stacks are not available with this
+                                                                                                                                                         rightmost four
+                                                                                task.
+                                                                                                                                                         spaces, you gain the
+                                                                             2. M ove the chosen Design to one of the        benefit shown between the two designs of
+                                                                                 available spaces of your desk on your        that column. This is either 1 Banked Shift, or 1
+                                                                                 Player board, keeping it design-side up.     Book. If you take all four Designs from those
+                                                                                 If you do not have an empty space, you       spaces you gain 2 Banked Shifts and 2 Books.
+                                                                                 cannot take the Design.                      Remember that any benefits you gain cannot
+                                                                                                                              be used in the same turn.
+
+
+
+          Orange places the 3 designs in the proper places of               Example:
+          her Player board. Only one design can be held in each
+          space.                                                            Ora nge sp ends 3 S hift s t o t a k e 3 De s i gns and pl aces them on her Pl ay er board . T hen,
+                                                                            t he Designs in t he Design dep a rt me nt are s l i d to the r i ght to cl os e the gaps and the
+                                                                            emp t y sp a c es a re refilled.
+
+
+
+
+                                                                                            CERTIFICATION                                        TASK: SELECT
+                                                                                            BENEFITS                                             AN ADVANCED DESIGN
+
+                                                                            Being certified in this department gives you       This task works the same way as the normal
+                                                                            two benefits:                                      ‘Select a Design’ task, except you can
+10                                                                              • You can store 1 additional Design on        select the top Designs from the Central
+                                                                                   your Player board.                          stack and from the stacks in the First Office.
+                                                                                                                               If you take the last Design from a stack in
+                                                                                • You may complete a new task:                 the First Office, immediately replace it with
+          At the end of her turn Orange slides all Designs to the right                                                        the one from the top of the Central stack.
+          and fills the empty spaces with new ones from the stacks.
+
+
+
+
+Kanban EV Rules.indd 10                                                                                                                                                             3/26/20 8:13 AM
+                                                           LOGISTICS DEPARTMENT
+                                                   Stock the warehouses with a Kanban order, and collect the Car Parts you need.
+
+          Other than training, there are three other tasks                         TASK: COLLECT
+          that can be completed in this department.
+          These tasks are related to acquiring Car Parts                           CAR PARTS
+          which you will use in Assembly and in R&D.                              To complete this task, spend 1
+                                                                                  Shift, take any number of Car
+                                                                                  Parts from any one warehouse
+                                                                  and place them on storage spaces on your
+                            TASK: ISSUE                           Player board. You must have an available
+                                                                  space on your Player board for each Car Part
+                            KANBAN ORDER                          you take.
+                            To complete this task, spend 1
+                            Shift and per form the following
+                            steps in order:
+
+
+               1. G ain 1 Banked Shift. Remember, any                               A Parts Voucher can be used        The 2 Batteries, 1 Electronics, 1 Body and 1 Drivetrain
+                  Banked Shifts gained cannot be used in                             to acquire any one Part from       Parts on the card are on the same side of the line as their
+                  the same turn.                                                     the supply that you need, but      matching warehouses and so those Parts are added to
+                                                                                     only at the moment you need        their warehouses. The Autopilot System on the card is on
+               2. C hoose a Kanban Order card from your                                                                the other side of the line from the Autopilot warehouse,
+                  hand and place it on the Kanban space                              it. It can be used only when
+                                                                                     completing the tasks Provide       and so is not added.
+                  vertically such that 4 of its symbols are
+                  on one side of the line, and 2 are on the                          a Needed Part in Assembly
+                  other. You choose whether the top or                               or Upgrade a Design in R&D,
+                  the bottom gets the 4 symbols. Kanban                              as specified in the rules for
+                  cards can be rotated 180 degrees.                                  these tasks. You cannot return
+               3. F or each symbol that matches a                                   a Parts Voucher and place
+                  warehouse on its side of the line, add 1                           a Car Part from the supply
+                  Car Part from the general supply to the                            on your Player board. You
+                  appropriate warehouse.                                             cannot use a Parts Voucher to
+                                                                                     acquire a Car Part that is not
+               4. R eturn the Kanban Order card face
+                  down to the bottom of the deck.                                    currently present in the supply.
+
+               5. D raw the top card from the Kanban
+                  Order deck into your hand.
+          Note: Y
+                 ou can only complete this task once per turn.
+                                                                                                                        Blue spends 1 Shift to take all Batteries from the warehouse
+                                                                                                                        and places them on her Player board.
+
+
+
+
+                               CERTIFICATION                                     TASK: RECEIVE
+                               BENEFITS                                          PARTS VOUCHER
+
+             Being certified in this department gives you         To complete this task, you must be certified in
+             two benefits:                                        this department. Spend 1 Shift to take 1 Parts
+                   • You can store 1 additional Car Part on      Voucher from the supply and place it next to                                                                             11
+                     your Player board.                           your Player board. At the end of your turn,
+                                                                  move the Parts Voucher to your Player board.
+                   • You may complete a new task:                                                                       Blue spends 1 Shift, gains one Voucher and places it on
+                                                                  Note: You can only complete this task once per
+                                                                                                                        her Player board, She would like to take another one but
+                                                                         turn.
+                                                                                                                        only one per player is available per turn.
+
+
+
+
+Kanban EV Rules.indd 11                                                                                                                                                           3/26/20 8:13 AM
+                          ASSEMBLY DEPARTMENT
+
+
+
+
+                                                                  ASSEMBLY DEPARTMENT
+                                                Provide the Parts needed to complete the assembly of Cars and watch them roll down the line!
+
+                                                                       The Assembly line is made up of Assembly                            TASK: PROVIDE
+                                                                       spaces to hold the Car Parts and conveyors
+                                                                       that move the Cars down the line as they are                        A NEEDED PART
+                                                                       built. Eventually, they roll out to the Test track                  To complete this task, spend
+                                                                       in the R&D department.                                              1 Shift and per form the
+                                                                                                                                           following steps in order:
+
+                                                                       FIRST: CLEAN OUT ASSEMBLY SPACES                      1. M ove a Car Part from your Player board
+                                                                                     At the start of your turn in                to an empty Assembly space for any
+                                                                                     this department (or when                    Model.
+          Before spending Shifts in the Assembly line, Purple cleans
+                                                                                     choosing to work here from                 • Instead of using a Car Part from your
+          the City Cars line because it’s filled with Car Parts.
+                                                                                     Administration), if a Model                  Player board, you can spend a Parts
+                                                                                     has all of its Assembly spaces               Voucher. If you do, take any Car Part
+                                                                                     full of Car Parts, return all of             from the supply and place it on an
+                                                                                     those Car Parts to the supply.               empty Assembly space.
+                                                                       Models which have Car Parts on only some
+                                                                       Assembly spaces are unaffected.                          • T he Car Part must differ from any
+                                                                                                                                  others currently in the Model’s
+                                                                       Other than training, there is only one                     Assembly Spaces. Reminder: You can
+                                                                       other task that can be completed in this                    use Recycling.
+                                                                       department.
+                                                                                                                                • If the Model has had any of its Car
+                                                                                                                                   Parts Upgraded (see R&D on page 14),
+                                                                                                                                   you must provide Upgraded Parts for
+                                                                                                                                   a Model first. You can only provide a
+                                                                                                                                   non-Upgraded Part once all Upgraded
+                                                                         RECYCLING                                                 Parts have been provided. The exact
+          Purple cannot place the Body because one is already            At any time during your turn, you may                     order of Parts does not matter, only
+          in the City Car line. He can’t place an Autopilot System       exchange a Car Part from your storage                     that a Model must have all of the
+          either, because he needs to provide the Upgraded Parts         with one in the Recycling pool. There can                 Upgraded Parts added before any
+          first. In this case his only option would be Electronics.      only ever be 3 Car Parts in the Recycling                 non-Upgraded Parts.
+                                                                         pool and each one must be different. The            2. M ove the Car at the top of this Model’s
+                                                                         use of Recycling is free and can be done                assembly line one position along the
+                                                                         as many times as you want during your                   arrows.
+                                                                         turn. However, Recycling cannot be used
+            A                                                            during Meetings.                                       • W hen the position it is moving to is
+                                                                                                                                  occupied by another Car, that other
+                                                                                                                                  Car is displaced along the path
+                                                                         Example:                                                 following the arrows to the next yellow
+                                                                                                                                  plate or off the conveyor.
+                                                                         Yello w sp ends 1 S hift                               • If there are multiple paths, you can
+                                                                         w hen w o rk ing in t he                                 choose freely. This continues until no
+                                                                         Lo gist ic s dep a rt ment                               further Cars are displaced.
+                                                                         t o t a k e 3 Bo dy
+                                                                         Ca r P a rt s fro m a                                  • S ee next page if a Car moves off the
+                                                                         w a reho u se. Think ing                                 end of a conveyor.
+             B                                                           a hea d t o his nex t                               3. P
+                                                                                                                                 lace a new Car of this Model from the
+                                                                         t u r n, he rea liz es he                              supply at the beginning of this Model’s
+                                                                         w ill need a Driv et ra in.                            assembly line. Skip this step if there are
+                                                                         H e do esn’ t ha v e                                   no more Cars of the Model in the supply.
+                                                                         o ne, b u t t here is
+12                                                                       o ne in Rec yc ling. H e
+                                                                         ex c ha nges o ne o f                              Important: T he Cars move on the Assembly line
+                                                                         his Bo dy Ca r P a rt s                                        each time one Part is added, not
+                                                                         fo r t he Driv et ra in in                                     just when all the Assembly spaces
+          By providing a unique Electronics to the Sports Car line,      Rec yc ling.                                                   are full.
+          Purple creates a chain of movements.
+
+
+
+
+Kanban EV Rules.indd 12                                                                                                                                                       3/26/20 8:13 AM
+                                     CAR MOVED OFF                    FULFILLED DEMAND
+                                     THE END OF A                     At the end of your turn, if either of the
+                                                                      Demand tiles in this department have no
+                                     CONVEYOR                         more Speech tokens next to them, the
+                                When a Car moves off                  current demand has been met. Set the empty
+                                the end of a conveyor, it             Demand tile to one side and draw a new
+                                rolls onto the Test track             one from the stack of Demand tiles, placing
+          in R&D. Per form the following steps:                       a number of Generic Speech tokens next to
+                 • G
+                    ain 1 or 2 PP, depending on which                it as indicated on the tile. After replacing
+                   conveyor delivered the Car.                        the empty Demand tile(s), shuffle the tiles set
+                                                                      aside back into the stack.
+                 • If the Car Model matches the one
+                   depicted on either of the Demand
+                   tiles, take a Generic Speech token                                                                            Purple provides a Drivetrain pushing all the City Cars down
+                   from next to the Demand tile, if there                                                                        the line. A new City Car enters in the beginning of line.
+                   are any left.
+                 • M ove the Car to end of the line of Cars
+                    behind the Pace Car on the Test track.
+          There can only be a maximum of 4 Cars
+          behind the Pace Car at any one time. If a 5th
+          Car were to enter the Test track, remove the
+          Car directly behind the Pace Car, advance
+          the other Cars to close the gaps behind it and
+          then place the new Car at the back. Return                  Place 2 Generic Speech tokens at the side of the tile.
+          the removed Car to the supply.
+
+
+
+
+              Example:                                                                                                           Purple needs a Battery or an Autopilot.
+              Pu rpl e s p e nd s 2 S hif t s wor k ing in Assemb ly a nd u ses b o t h o f t hem t o p ro v ide needed          So he uses Recycling to exchange one of his Parts.
+              Part s. He f ir s t c hoos e s t o a d d a P a rt t o t he Cit y Ca r (green Mo del), w hic h c u rrentl y has
+              n o U pgr a d e d c om p one nt s , s o he is free t o a dd w hic hev er Ca r P a rt he w a nt s w it h the
+              e x c e pt ion of t he B od y whic h ha s a lrea dy b een a dded. H e c ho o ses t o a dd a Driv etr ai n,
+              m o vi n g t he C a r P a r t f rom his P la yer b o a rd t o o ne o f t he emp t y Assemb ly sp a c es of the
+              C i t y C ar.
+              This moves the green Car along the conveyor, and he pushes the others as shown in the
+              image to the right. To finish the task, another green Car is added to the start of the conveyor.
+              S e c o n d, he wa nt s t o a d d a P a r t t o t he Co nc ep t Ca r (b la c k Mo del). Chec k ing t he
+              U pgrade d c om p one nt s in R & D , the Ba t t ery a nd Au t o p ilo t Syst em ha v e a lrea dy b een
+              U pgrade d . T he re f ore , b ot h of t hese P a rt s mu st b e a dded b efo re a dding a ny no n-
+              U pgrade d P a r t s . Unf or t una t e ly, he do esn’ t ha v e eit her o f t hese P a rt s himself, b u t there
+              i s a B att e r y in R e c yc ling . H e e x c ha nges his Driv et ra in fo r t he Ba t t ery in Rec yc ling and
+              t h e n u se s t ha t t o a s s e m b le a C a r.
+              Th e bl ac k C a r is m ov e d a long t h e c o nv eyo r, p u shing t he o t hers a s sho w n. This c a us es
+              t h e gre e n C a r t o roll of f t he c on v eyo r a nd o nt o t he Test t ra c k .                               By placing the Battery in the Concept Car line, Purple
+                                                                                                                                 manages to move the City Car out of the line and scores
+                                                                                                                                 2 PP. The Car is ready to be tested.
+
+
+
+
+                               CERTIFICATION
+                               BENEFITS
+
+               Being certified in Assembly unlocks the
+               5th garage space on your Player board.
+               Although this garage is unlocked by being                                                                                                                                          13
+               certified in Assembly, you only gain the
+               benefit of it when you park a Car in there,
+               which is part of the next department to be                                                                        Since City Cars were in Demand, Purple gains one Gener-
+               explained...                                                                                                      ic Speech token. Then he moves the Car to the Test track.
+
+
+
+
+Kanban EV Rules.indd 13                                                                                                                                                                  3/26/20 8:13 AM
+                                    RESEARCH & DEVELOPMENT DEPARTMENT
+                                Claim Cars from the Test track and park them in your garage for final testing, and upgrade Car Parts of the various models.
+
+                                                                     Other than training, two other tasks can be             Note: To speed up the game, and because
+                                                                     completed in this department. Claiming a                       choosing a garage may take some time, it is
+                                                                     Car requires there to be a Car on the Test                     recommended to keep your claimed Car(s)
+                                                                     track that matches one of your Designs, and                    next to your Player board until the end of your
+                                                                     upgrading a Part requires you to have both a                   turn. Only then proceed with the last steps.
+                                                                     suitable Design and a matching Car Part.
+
+
+                                                                                      TASK: CLAIM CARS                                         TASK: UPGRADE
+                                                                                      To claim a Car, you must have                            A DESIGN
+                                                                                      a Design on your desk that                            To complete this task, you
+                                                                                      matches a Car on the Test                             must have a Design on your
+                                                                                      track. To complete this task,                         Player board depicting both
+                                                                                      per form the following steps:          the Model you wish to upgrade and the Part
+          Purple sends a City Car Design and a Truck Design to the                                                           you are upgrading, as well as the Car Part
+          bottom of the Central deck, spends 3 Shifts and claims
+                                                                        1. C hoose which Cars you want to claim
+                                                                           from the Test track. For each Car you             itself.
+          both Cars.
+                                                                           want to claim, return a matching Design           Spend 1 Shift and per form the following steps:
+                                                                           (one that depicts the Model of the
+                                                                           Car you want to take) from your Player                1. M ove the Car Part you are using
+                                                                           board to the bottom of the Central                        from your Player board to any empty
+                                                                           stack. You must also have an empty                        Upgrade space for the Model you are
+                                                                           garage on your Player board for each                      upgrading. Instead of using one of your
+                                                                           Car you want to take.                                     own Car Parts, you can spend a Parts
+                                                                                                                                     Voucher to take any Car Part from the
+                                                                        2. S pend the appropriate number of Shifts to               supply and place that on the Upgrade
+                                                                           take the Cars from behind the Pace Car.                   space. Remember: You can also use
+                                                                              • T he 1st Car behind the Pace Car                    Recycling.
+                                                                                 requires 1 Shift.                               2. R eceive the benefit depicted in the
+                                                                              • The 2nd Car: 2 Shifts.                               Upgrade space you filled (if any is
+                                                                                                                                     depicted).
+                                                                              • The 3rd Car: 2 Shifts.
+                                                                                                                                 3. O n the Upgrade Value track, move the
+                                                                              • The 4th Car: 3 Shifts.                               marker for the Car Part you used one
+                                                                        3. A
+                                                                            fter you have finished claiming Cars,                   space to the right (if able).
+          Purple places each of the Cars in one of his garages,
+                                                                           advance the Pace Car a number of                      4. F lip the Design you used face down to
+          gains the bonuses depicted, and then flips the Garage
+          tiles over.
+                                                                           spaces along the Test track equal to the                  show the Upgraded Design and place it
+                                                                           number of Cars you took. If the Pace                      to the right of your Player board.
+                                                                           Car reaches or crosses a striped space,
+                                                                           move the Meeting marker to the proper                 5. E arn 2 PP (indicated on the Upgraded
+                                                                           space in the Administration Department.                   Design side of the tile).
+                                                                           This indicates that there will be a board             6. C heck to see if you have achieved a
+                                                                           Meeting at the end of the current day                     Factory Goal (see page 16).
+                                                                           (see page 19). Then advance the other
+                                                                           Cars to close the gaps behind it.
+                                                                        4. P
+                                                                            lace each Car in any empty garage               Note: Each Model of Car has one Design tile for
+                                                                           on your Player board. For each Car you                   each Car Part, plus one Design tile which
+                                                                           place, receive the benefit depicted on                   does not feature a Part, and cannot be used
+                                                                           the Garage tile next to it (see Reference                to upgrade.
+                                                                           book), and then flip the Garage tile.
+                                                                        5. C
+                                                                            heck to see if you have achieved a
+14                                                                         Factory Goal (see page 16).
+
+
+          Purple advances the Pace Car 2 spaces along the track.     Note: You only advance the Pace Car at the end of
+          It reaches (and passes) the striped space, so a Meeting           your turn, after you have claimed all the Cars
+          will take place at the end of the day.                            you want to.
+
+
+
+
+Kanban EV Rules.indd 14                                                                                                                                                          3/26/20 8:13 AM
+             TESTED DESIGNS                                         Example:
+             Any Upgraded Designs you have, for which
+             you also have a matching Car in one or                 Blu e ha s 3 U p gra ded Designs, o ne
+             more of your garages is considered to be               fro m t he SU V, o ne fro m a S p o rt s Ca r
+             a Tested Design. When you have a Design                a nd a no t her fro m a Co nc ep t Ca r. She
+             that is Tested (which could be immediately             o nly ha s a n SU V a nd a S p o rt s Ca r in
+             after upgrading it, or immediately after               her ga ra ges. H er S U V a nd S p o rt s Car
+             claiming a Car), move it from the side of              U p gra ded Designs a re c o nsidered to            Blue wants to upgrade the Body from her SUV and the
+             your Player board to above your Player                 b e Test ed Designs.                                Electronics Part from a Truck.
+             board, directly above a matching Car.
+
+
+             Tested Designs score you PP at the end of
+             each week (see page 19) and at the end of
+             the game (see page 24).
+
+
+             Note: If you have more than one matching Car,
+                    it doesn’t matter which the Upgraded
+                    Design is above. The fact that the Design                                                           To get the right Parts, she exchanges her Drivetrain with a
+                    is above your Player board indicates that                                                           Body from Recycling, and discards a Parts Voucher for the
+                    it is Tested. You can have more than one                                                            other Part.
+                                                                  Blue moves the SUV and the Sports Car above
+                    Tested Design above each Car.                 the Cars garages. The Concept Car Design is not
+                                                                  Tested, so she keeps it next to her Player board.
+
+
+
+
+                                CERTIFICATION                       Example:
+                                BENEFITS                            Blue is certified in R&D and is about to
+                                                                    complete the task: Upgrade a Design.
+                                                                    Since the value of the Car Part she
+             Once you are certified in this department,             wants to use is already high, this is a
+             remove the Lock from your Double-Upgrade               good time to do this.
+             tile on your Player board. You now have
+             a one-time ability to double-upgrade                   The Design she wants to use is the
+             a Design whenever you complete the                     Drivetrain from her SUV. Blue doesn’t               She places the Parts in the respective Models’
+             Upgrade a Design task.                                 currently have a Drivetrain and there               upgrade spaces, gaining 1 Book and 2 PP.
+             When you do this, take the following steps:            isn’t one in Recycling. However, she
+                                                                    does have a Parts Voucher, so she                   She then advances each of the related Value
+                   1. Increase the Car Part’s value by 2           retur ns this to the supply and places a            markers one space to the right.
+                      steps instead of just 1 (if able) and         Drivetrain from the supply on an empty
+                      flip its Value marker to the Double-
+                                                                    Upgrade space of the SUV.
+                      Upgrade side.
+                   2. G ain PP equal to the new value of the       S he flip s t he Do u b le-U p gra de t ile t o
+                      Car Part.                                     u se t he Do u b le-U p gra de a b ilit y. The
+                                                                    v a lu e o f t he Driv et ra in inc rea ses from
+                   3. F lip your Double-Upgrade tile on your       3 t o 5 (t w o st ep s inst ea d o f o ne). S h e
+                       Player board.                                flip s t he Va lu e ma rk er a nd sc o res 5 PP.
+                                                                    Then, she sc o res 2 P P fo r her Design
+                                                                    t ile.
+             Note: Each type of Car Part can only be dou-
+                    ble-Upgraded once during the game.
+                    I.e. no two players can double-upgrade
+                    the same Part.
+
+               1                                              2                   3
+
+
+                                                                                                                        Blue scores 2 PP for each tile. Since she has an SUV              15
+                                                                                                                        in her garage, the Body design is considered Tested
+                                                                                                                        and she moves it to the top of her SUV garage, and
+                                                                                                                        puts her untested Electronics design for the Truck to
+                                                                                                                        the side of her board.
+
+
+
+
+Kanban EV Rules.indd 15                                                                                                                                                          3/26/20 8:13 AM
+                                                         ADMINISTRATION DEPARTMENT
+                                                                         From here, you can micromanage another department.
+
+
+                                                                          When you work in Administration, you may                  Since there is no specific task in Administration,
+                                                                          also choose one other department to work in.              Shifts worked here can only be used for
+                                                                          You can split your Shifts and Books however               training.
+                                                                          you like between Administration and the
+                                                                                                                                    Note: The Workstation spaces in Administration only
+                                                                          chosen department: only in Administration, or
+                                                                          only in the chosen department, or in both.                       offer 1–2 Shifts, instead of the usual 2–3 Shifts;
+                                                                                                                                           however, this makes it a good place to use
+                                                                                                                                           those Shifts you’ve stored up in the Shift Bank.
+
+
+
+                                                                             Example:
+                                                                             Yello w is a t t he Wo rk st a t io n t ha t gives 2 Shi fts , but he s pend s 2 Shi fts from the
+                                                                             S hift Ba nk t o w o rk a t o t a l o f 4 S hift s on thi s tur n. He al s o has 3 Books . He choos es
+          Yel l o w spends 2 Shifts from the Shift bank, plus 1 more
+                                                                             Lo gist ic s a s his o t her dep a rt ment a nd d eci d es to s pend 3 Shi fts wor ki ng i n Logi s ti cs
+          from Administration to work 3 Shifts in Logistics.
+                                                                             a nd his rema ining S hift t o t ra in in Admi ni s tr ati on. T hen he s pend s 2 Books to tr ai n i n
+                                                                             Administ ra t io n a nd t he 3 rd Bo o k t o tr ai n i n Logi s ti cs .
+
+
+
+
+                                                                                               CERTIFICATION
+                                                                                               BENEFITS
+
+                                                                              Becoming certified in Administration
+                                                                              allows you to have 1 additional
+          Yel l o w also spends 2 Books to train in Administration and        Speech token on your Player board.
+          1 more to train in Logistics.
+
+
+
+
+                                                                          FACTORY GOALS
+                                                                          During setup, three pairs of Factory Goal                 in the box. It is possible for the same player to
+                                                                          tiles were placed in the departments of the               achieve both Goals within a department.
+                                                                          factory where the board of directors want to
+                                                                          see some improvement:                                     THE REQUIREMENTS OF THE GOALS
+                                                                              • Claiming Cars for final testing in R&D              ARE AS FOLLOWS:
+                                                                              • Upgrading Designs in R&D                                • C laiming Cars: Have the indicated
+16                                                                            • Certifications                                             number of Cars in your garages.
+
+                                                                          When a player meets the requirements of a                     • U pgrading Designs: Have the indicated
+                                                                          Goal, they immediately take 1 of the Generic                     number of Upgraded Designs.
+          Yel l o w gains his 3rd Certification and thus meets the
+          requirements of the Certification Factory Goal. He gets         Speech tokens from its tile. Once all Speech                  • C ertifications: Have the indicated
+          one of the Speech tokens on the Goal.                           tokens have been removed from a Goal,                            number of Certifications.
+                                                                          remove it from the board and place it back
+
+
+
+
+Kanban EV Rules.indd 16                                                                                                                                                                    3/26/20 8:13 AM
+                                                SANDRA, THE FACTORY MANAGER
+                                                   I’m responsible for the factory production and I’m here to evaluate your performance.
+
+
+          Like the other players, Sandra participates                    When she moves, she is placed on the next
+          in the Select Workstation and Work Phases,                     empty Workstation of the next department
+          following special rules:                                       going from top to bottom. If all of the
+          In the first day of the game, Sandra is at her                 Workstations in the next department are
+          desk in Administration doing paperwork; she                    full, she skips that department and moves
+          will per form no tasks that day. At the start                  to the next one instead, and so on. When
+          of each subsequent day, during the Select                      moving to Administration, Sandra ignores
+          Workstation Phase, Sandra takes her turn at                    the Workstations and sits at her desk. On the
+          selecting a new department in the normal                       day after reaching her desk, she starts again
+          order. Therefore, at the start of day 2, she will              moving through the departments from top to
+          be the last to move.                                           bottom.
+
+
+
+              Example:
+                                                                                                                                      Both R&D Workstations are occupied. Sandra moves to
+              A t th e s t a r t of d a y 2 , Wor k e r m e ep les a re lying do w n in Wo rk st a t io n Alley a nd Sa nd r a
+                                                                                                                                      the next available Workstation from top to bottom.
+              i s at h e r d e s k . Ea c h p la ye r in order selec t s a new Wo rk st a t io n t o w o rk in, a nd t hen
+              S an dra c hoos e s la s t . B ot h of t he Wo rk st a t io ns in R& D a re o c c u p ied, so she is p la ced on
+              t h e u pp e r m os t Wor k s t a t ion in A s semb ly.
+
+
+
+
+              Example:
+              A t th e s t a r t of d a y 3 , t he p la ye r s in R& D first c ho o se a new dep a rt ment t o w o rk in ,
+              fo l l o w e d b y S a nd r a , a nd t he n t he o t her p la yers. I f Ora nge a nd P u rp le b o t h c ho o s e to
+              w o rk i n L og is t ic s in d a y 3 , S a nd r a w ill mo v e t o t he emp t y Wo rk st a t io n in Design.
+
+
+                                                                                                                                      Orange and Purple play first, and both move to Logistics.
+                                                                                                                                      Sandra plays next, and again moves to the next available
+                                                                                                                                      Workstation from top to bottom.
+
+
+
+          EVALUATION
+          From day 2 onwards, when it is Sandra’s turn                   If you are evaluated, check the criteria for
+          to act during Phase 2, she evaluates the                       penalty on the table you can find on the next
+          department she is currently in. She evaluates                  page. If you meet this criteria, you lose 1 PP,
+          the player or players who have the least                       plus another 1 PP for each Banked Shift you
+          training in the department she is in.                          have fewer than 5.
+
+
+
+
+              Example:
+              S an dra is e v a lua t ing t he D e s ig n dep a rt ment . P u rp le, Blu e, a nd Yello w a re t he eq ual
+              l o w e st on t he t r a ining t r a c k a nd a re a ll su b jec t t o ev a lu a t io n. Blu e ha s 4 Designs i n her
+              de sk s an d p a s s e s e v a lu a t ion wit ho u t p ena lt y. P u rp le ho w ev er o nly ha s 1 Design in hi s                                                                        17
+              de sk s an d is p e na liz e d . H e only h a s 2 S hift s b a nk ed a nd t herefo re lo ses a t o t a l o f 4 PP       Purple, Blue, and Yellow are all tied on the lowest space
+                                                                                                                                      of the bottom track .
+              ( 1 + 5 − 2 ) . Ye llow ha s no D e s ig n s in his desk s a nd is a lso p ena liz ed. H o w ev er, he has
+              4 B an k e d S hif t s , s o los e s 2 P P.
+
+
+
+
+Kanban EV Rules.indd 17                                                                                                                                                                       3/26/20 8:13 AM
+           Criteria for penalty                 Penalty                  DEPARTMENT                                CRITERIA FOR PENALTY
+
+                                                                              Research &
+                                                                                                                   Have 2 or fewer Upgraded Designs
+                                                                              Development
+
+
+
+                                                                              Assembly                             Have 2 or fewer Cars in your garages
+
+
+
+
+                                                                              Logistics                            Have 2 or fewer Car Parts on your Player board
+           Departmental task
+
+
+
+                                                                              Design                               Have 2 or fewer Designs on your Player board
+
+
+
+
+                                                                              Administration                       Be certified in 2 or fewer departments
+
+
+
+
+                                                                     DEPARTMENTAL TASK
+          Blue has 4 Designs. She does not get any penalty.          After evaluating the department she is in, Sandra per forms a specific task in that department.
+                                                                     Remember, Sandra does not per form her departmental task on day 1 of the game.
+
+                                                                         DEPARTMENT                                   DEPARTMENTAL TASK
+                                                                                                                      Advance the Pace Car 1 space. Advance
+                                                                               Research &                             all Cars behind it up to fill the gap. If the
+                                                                               Development                            Pace Car moves onto a striped space, this
+                                                                                                                      triggers a Meeting.
+
+
+                                                                                                                      Remove all Car Parts from all Assembly
+                                                                               Assembly
+                                                                                                                      spaces.
+
+
+
+                                                                                                                      Remove all but 1 Car Part from each
+                                                                               Logistics
+                                                                                                                      warehouse.
+
+
+                                                                                                                      Shuffle and return the rightmost 4 Design
+          Yel l o w has no Designs but he has 4 Shifts banked. He
+          loses 2 PP (1 + 5 - 4).
+                                                                                                                      tiles to the bottom of the Central stack. In
+                                                                               Design                                 a 2-player game, remove the rightmost 8
+                                                                                                                      tiles instead. Then, slide the Designs down
+                                                                                                                      and fill any gaps as normal.
+
+
+
+                                                                               Administration                         Per form End-of-Week Scoring.
+
+18
+
+
+          Purple has only 1 Design, so he gets a penalty. He has 2
+          Shifts banked. He loses 4 PP (1 + 5 - 2).
+
+
+
+
+Kanban EV Rules.indd 18                                                                                                                                               3/26/20 8:13 AM
+                          END-OF-WEEK SCORING
+          When Sandra per forms her Departmental Task                                                   • T hen, advance the
+          in Administration, the Week comes to an end                                                     Week marker by 1
+          and all players score PP as follows:                                                            space unless it is
+                                                                                                          already on position
+                                                                                                          3 (in that case just
+                For each Car in your garage:                                                              ignore this step).
+               • G ain 1 PP for each upgrade that has
+                 been made to that Model (by all                             Example:
+                 players). To do this, count the number of
+                 Car Parts on the Upgrade spaces of the                      Ora nge ha s 3 Cit y Ca rs a nd 1 S p o rts Car
+                 Model.                                                      in her ga ra ges. The Cit y Mo del ha s been
+               • G ain 1 PP for each Tested Design you                      U p gra ded 3 t imes, a nd she ha s 2 Tes ted
+                  have of that Model.                                        Designs fo r t he Cit y Mo del. Therefo re,
+                                                                             ea c h o f her Cit y Ca rs is w o rt h 5 P P ; 15 PP
+                                                                             in t o t a l.
+                                                                             The S p o rt s Ca r ha s o nly b een U p grad ed
+                                                                             o nc e, a nd no t b y her, so it is o nly wor th          Orange scores 3 + 2 PP from her City Car Upgrades. She
+                                                                             1 P P.                                                    scores 15 PP because she has 3 City Cars (at 5 PP each).
+
+
+
+
+                                  MEETINGS
+          Once we have enough test data, it’s time for                   Remember, there are several ways you can                      She didn’t upgrade any Parts on her Sports Car. She scores
+                                                                                                                                       the number of upgrades made by other players, for 1 PP.
+          everyone to meet in the Meeting room and                       get Speech tokens:
+          discuss our findings. This is time for you to show                   1. B eing the first person to reach the last
+          off your accomplishments to Sandra.                                      space on a training track.
+                                                                               2. R eaching the 2nd and 4th sections of
+                                   As mentioned earlier,                           the Certification track.
+                                   when the Pace Car                           3. Accomplishing Factory Goals.
+                                   reaches or passes a
+                                   striped space, move                         4. C ompleting assembly of a Car that is
+                                   the Meeting marker                              in Demand.
+                                   to the Meeting space                        5. P arking a Car in a garage that rewards
+                                   in Administration. At                           you with a Speech token.
+                                   the end of that Work
+          phase, after everyone has taken their turns
+          (including Sandra), the Meeting begins.                        At the start of the Meeting, there are 4
+                                                                         Per formance Goals on the table. Each player
+                                                                         also has 3 in hand, of which 1 (and only 1)                   The 4 Performance Goals at the beginning of the Meeting.
+          Note: Recycling cannot be used during a Meeting.               must be played during the Meeting.
+                                                                         A Meeting is resolved with players taking
+                                                                         individual turns in Certification track order
+          At the Meeting, you will use your Speech tokens                (from right to left). Once all players have taken
+          to discuss Per formance Goals and earn PP.                     a turn, the process starts again, following the
+                                                                         same order. If a player passes (see next page),
+                                                                         they can still take further turns in the Meeting,
+                                                                         but when all players pass consecutively, the
+                                                                         Meeting is over.
+                                                                                                                                                                                                        19
+             Example:
+             A t th e i m a g e in t he r ig ht , p la ye r s t a k e t u r ns du ring t his Meet ing in t he fo llo w ing o rd er :   Meeting order is determined by the position of the players
+             Pu rpl e , O r a ng e , Ye llow, B lu e , a nd t hen b a c k t o P u rp le, a nd so o n.                                  on the certification track.
+
+
+
+
+Kanban EV Rules.indd 19                                                                                                                                                                        3/26/20 8:13 AM
+                                                                     On your turn you must choose one of the                        Important notes on Per formance Goals:
+                                                                     following two options:                                            • You must play 1 of your Per formance
+                                                                                                                                          Goals from your hand at each Meeting,
+                                                                     A) Speak. P er form one or both of the following                    even if you will not score any PP for it.
+                                                                                steps:                                                 • You are not required to play a Speech
+                                                                         1. P lay 1 of your Per formance Goals from                      token on your own played Per formance
+                                                                             your hand face up to the table near the                      Goal.
+                                                                             Meeting room.                                             • You may place a Speech token on a
+                                                                                                                                          Per formance Goal, even if it will score
+                                                                     Note: You must do this once and only once per
+                                                                                                                                          you 0 PP.
+                                                                            Meeting at some point before you pass.
+
+                                                                         2. P lace 1 of your Speech tokens on the
+          Blue places one Speech token on the 3× icon. She can               highest-numbered empty speech icon of a                SCORING PERFORMANCE GOALS
+          score 2 PP per Car up to a maximum of 3 Cars. Since she            Performance Goal of your choice that you               Sandra is very keen on the Per formance Goals
+          has more than 3 Cars, she scores 6 PP.                             don’t already have a Speech token on.                  but grows less interested in each one the more
+                                                                            Score PP based on the Goal (see below).                 she hears about it.
+                                                                     Note: If you played your Performance Goal this                The number of Speech icons on a Goal
+                                                                            turn, and if you choose to place a Speech               indicate the number of players who can
+                                                                            token, you must place it on that Goal.                  speak about that Goal at the Meeting. Each
+                                                                                                                                    Per formance Goal depicts a number of PP at
+                                                                                                                                    the bottom, as well as a multiplier inside each
+                                                                                              OR                                    speech icon.
+                                                                                                                                    When you place a Speech token on a card,
+                                                                     B) Pass. Y
+                                                                               ou can only pass if you have already                you score the PP depicted for each time you
+                                                                              played one of your Performance Goals.                 meet that Goal, up to a maximum number
+                                                                              Remember, you can still take part in                  of times as the multiplier shown on the icon
+                                                                              the Meeting if you get a later turn in                where you placed the Speech token.
+                                                                              the same Meeting.                                     (See the Reference book for descriptions of
+          In a later turn Blue plays one of her Performance Goals.                                                                  the Per formance Goal cards.)
+          She decides not to place a speech token on it. From now
+          on she is allowed to Pass.
+
+
+                                                                        Example 1:
+                                                                        P u rp le is ex c it ed t o b ra g a b o u t t he 5 Upgr ad ed Des i gns he has , but the hi ghes t
+                                                                        mu lt ip lier is 3 ×, so Sa ndra o nly c a res about 3 of them. He pl aces a Speech token on
+                                                                        t he c a rd a nd sc o res 6 P P (3 U p gra ded Des i gns , 2 PP each). Or ange pl anned real l y
+                                                                        p o o rly fo r t his Meet ing, a nd t his is t he onl y Per for mance G oal wor th any thi ng to her.
+                                                                        S he p la c es a Sp eec h t o k en o n t he space wi th the 2 mul ti pl i er, but s i nce s he onl y has
+                                                                        1 U p gra ded Design, she sc o res 2 P P (1 Des i gn, 2 PP each). If s he had 2 or more, s he
+                                                                        w o u ld ha v e sc o red 4 P P. This mo v e annoy s the Yel l ow pl ay er who has 3 Upgr ad ed
+                                                                        Designs, b u t b ec a u se Sa ndra is no w getti ng ti red of hear i ng about i t, the onl y s pace
+                                                                        left is 1 ×. Desp it e ha v ing 3 U p gra ded Des i gns , he can onl y s core 1 of them. So Yel l ow
+                                                                        dec ides t o sc o re a dif ferent Go a l. Bl ue has 1 Upgr ad ed Des i gn, s o s he takes the
+                                                                        o p p o rt u nit y t o p la c e a S p eec h t o k en on the card to s core 2 PP.
+          Purple has 5 Upgraded Designs, but he can only score 3.
+          He places a Speech token on the 3× icon and scores 6 PP
+          (3 × 2 PP per Upgraded Design).
+
+
+
+
+20
+
+
+          Orange only has 1 Upgraded Design. She places a Speech     Yellow only has 1 Upgraded Design. But since this Goal         Blue has 1 Upgraded Design and takes the opportunity.
+          token on the 2× icon, and scores 2 PP. She could have      would give him only 2 PP, he decides to score the Certifica-   She Scores 2 PP.
+          scored 2 Upgraded Designs if she’d had them.               tion in Assembly Performance Goal and scores 4 PP instead.
+
+
+
+
+Kanban EV Rules.indd 20                                                                                                                                                                     3/26/20 8:13 AM
+              Example 2:
+              O n a l at e r t u r n, t he re a re no P e r fo r ma nc e Go a ls left t ha t int erest Blu e, so she p lay s
+              h e r o w n P e r f or m a nc e Goa l f rom her ha nd a nd p la c es a Sp eec h t o k en o n it . P u rp l e
+              i s f o c u sed on a not he r P e r f or m a nc e Go a l t ha t w ill giv e him go o d P P, a nd p la c es a
+              S pe e c h t ok e n on it . O r a ng e is s t ill irrit a t ed t ha t she didn’ t p la n w ell fo r t his Meet in g,
+              an d i s fed up wit h ot he r p la ye r s sc o ring so ma ny P P. Seeing t ha t P u rp le w o u ld b e abl e
+              t o sc o re a lot of P P f rom t he P e r fo r ma nc e Go a l p la yed b y Blu e, Ora nge p la c es a
+              S pe e c h t ok e n on t ha t P e r f or m a nc e Go a l fo r 0 P P, in o rder t o redu c e t he nu mb er of PP
+              Pu rpl e c a n s c ore .
+              S i n c e B l ue c a n P a s s he r ne x t t ur ns, she w ill w a it fo r new sc o ring o p p o rt u nit ies fro m the
+              o th e r pl a ye r s ’ P e r f or m a nc e Goals.
+
+
+                                                                                                                                       Blue can pass and wait for the Performance Goals played
+               3× multiplier: Score up to                                                                                             by the other players. Orange scores 0 PP from Blue’s
+                               3 Upgraded Designs                                                                                      Performance Goal.
+                                                                                                 Subject to be scored:
+               2× multiplier: Score up to                                                       Upgraded Designs on your desk
+                               2 Upgraded Designs
+
+
+               1× multiplier: Score up to
+                               1 Upgraded Designs
+
+
+
+
+                          Each Scored
+                          Upgraded Design is worth 2 PP
+
+
+
+
+          END OF THE MEETING
+          Once everyone passes consecutively, per form                        4. D
+                                                                                  etermine the next Meeting’s                         The Meeting marker is returned to the Test track.
+          the following steps:                                                   Per formance Goals:                                   The Production Cycle marker advances.
+
+               1. R eturn Speech tokens used during the                       a. 	E ach player places 1 of their 2
+                   Meeting back to the respective players,                         remaining cards from their hand
+                   placing them to the side of their Player                        face down on an empty space in the
+                   boards. Unused Speech tokens (ones                              Meeting room.
+                   remaining on your Player board) are not                     b. Reveal all the cards played.
+                   moved.
+                                                                               c. 	If there are fewer than 4 players, fill the
+               2. E ach player with any Generic Speech                            rest of the spaces with cards from the
+                   tokens by the side of their Player board                        deck.
+                   may return those tokens to the supply.
+                   For each token they return, they move                      5. E
+                                                                                  ach player draws 2 new Per formance
+                   one of their own Speech tokens from the                       Goals from the deck and adds them to
+                   side of their Player board onto an empty                      their hand.
+                   slot on their Player board.                                6. R
+                                                                                  eturn the Meeting marker to the Test                After placing one card from their hand in the Meeting
+               3. D iscard all remaining face-up                                track.                                                room, players refill their hand to 3 Performance Cards.
+                  Per formance Goal cards.                                    7. A dvance the Production Cycle marker
+                                                                                  one space unless it is already in position 3.
+
+
+
+
+          END OF THE GAME
+          The Production Cycle marker and Week                           Note: It is possible for there to be more than 3
+          marker track the end of the game. When one                            Meetings before 2 Weeks have passed, and
+          of them is at least on the 2nd space and the                          vice-versa. The Meeting is always at the end                                                                              21
+          other is at least on the 3rd, the end of the                          of the day.
+          game is triggered. Finish the day, including
+          a possible End-of-Week Scoring, Meeting, or
+          both, and then proceed to Final Scoring. (See                                                                                The Meeting is just finished. The game is immediately over
+          back page of this rulebook.)                                                                                                 because the Meeting just finished the day.
+
+
+
+
+Kanban EV Rules.indd 21                                                                                                                                                                          3/26/20 8:13 AM
+          VARIANT 1
+                                                                          VARIANTS
+                                                                          VARIANT 1 — NICE SANDRA
+                                                                                                                              During Setup, place your PP marker on
+                                                                          Sandra is in a much better mood. Instead of         position 0 of the track instead of position 15.
+                                                                          punishing you for not being a good worker, she      Also, use the side with the green strip of the
+                                                                          rewards you for doing well!                         Sandra Reference tile.
+                                                                                                                              When Sandra evaluates a department, she
+                                                                          Criteria for reward             Reward              evaluates the player or players who have the
+                                                                                                                              most training in that department instead of
+                                                                                                                              the players with the least training.
+          Orange and Purple both gain 2 PP.
+                                                                                                                              If you are evaluated, check the table below.
+                                                                                                                              If you meet the requirements listed, you gain
+                                                                                                                              1 PP for each Banked Shift you have over 5.
+
+          VARIANT 2                                                                                                           E.g. If you have 7 Banked Shifts, you gain 2 PP.
+
+
+
+                                                                           Departmental task
+
+
+                                                                               DEPARTMENT                                  CRITERIA FOR REWARD
+                                                                                     Research &
+                                                                                                                           Have 2 or more Upgraded Designs
+                                                                                     Development
+          Blue must place her Car in the leftmost empty Garage.
+
+                                                                                     Assembly                              Have 2 or more Cars in your garages
+
+
+          VARIANT 3                                                                  Logistics                             Have 2 or more Car Parts on your Player board
+
+
+
+                                                                                     Design                                Have 2 or more Designs on your Player board
+
+
+
+                                                                                     Administration                        Be certified in 2 or more departments
+
+
+
+          Purple has experience with the game, but the other
+          players do not. Purple decides to play with the Expert tiles
+          to make his game a bit more challenging.                        VARIANT 2 — T HE PLANNER                          VARIANT 4 — DELAYED TUNING
+                                                                          Place your 4 Garage Bonus tiles in any order       In this variant, you keep the 4 leftmost Garage
+                                                                          that you want. The tile with the Lock on its       Bonus tiles next to your board. Only the tile
+                                                                          back is placed in the rightmost space. During      with the Lock on its back is placed in the
+                                                                          the game, however, when you Claim a Car, it        rightmost space. When placing a Car in one of
+          VARIANT 4                                                       must be placed in your leftmost empty garage.      your garages, you choose one of the tiles next
+                                                                                                                             to your board, and place it in the space of
+                                                                                                                             the garage of the Car you just took. You can
+                                                                                                                             gain the bonus at any time on a future turn by
+                                                                          VARIANT 3 — EXPERT TUNING                          flipping the tile over. You cannot flip the tile in
+                                                                                         During setup, use the Expert        the same turn you earned it. Since you cannot
+                                                                                         Garage tiles instead of the         use Books, Parts Vouchers, or Banked Shifts on
+                                                                                         Basic Garage tiles. Note that       the turn you gain them, this means it will be
+                                                                                         you could have some players         two turns before you are able to use them.
+22                                                                                       using Basic Garage tiles and
+                                                                                                                             Because of this delay, Cars gained during the
+                                                                                         others using Expert Garage
+                                                                                         tiles (if experienced players are   last day of the game will not give you any
+                                                                          playing with a new player).                        benefits.
+          Yel l o w chose to place the Garage tile that gains him 2
+          Books. But he needs to wait for the next day to flip the tile
+          and get them. This means 2 days before he can use them.                                                            Note: You are free to mix variants.
+
+
+
+
+Kanban EV Rules.indd 22                                                                                                                                                         3/26/20 8:13 AM
+          3-PLAYER RULES                                      CHANGES                                           SANDRA’S TIPS
+                REMINDER                                       IN THIS EDITION                                    • K eep an eye on Sandra’s next move
+                                                                                                                     and plan accordingly.
+                                                                                                                  • R
+                                                                                                                     emember that if Sandra skips a
+          Make the following changes to the setup:             If you are already familiar with Kanban:
+                                                                                                                    department, the game is one day
+                                                               Automotive Revolution or Driver’s Edition, here
+               • C over the Test track printed on the                                                              shorter. This movement may end the
+                                                               are the changes to the rules in this edition:
+                  Game board with the Test track overlay                                                            game suddenly!
+                  showing the side with 3 people.                 • You may no longer replace Cars in your
+                                                                                                                  • A
+                                                                                                                     void penalties from evaluation. Try not
+                                                                     garages with new ones.
+               • F actory Goals: Place only 1 Generic                                                             to be in the last position on the training
+                   Speech token on the harder Goal of             • W hen Sandra penalizes you, you now            track and keep plenty of Banked Shifts if
+                   each pair, for a total of 9 Speech tokens         lose 1 PP in addition to PP for any            you are.
+                   on Factory Goals.                                 Banked Shifts that you have below 5.
+                                                                                                                  • S ometimes it is OK to lose some PP to
+               • Training Awards: Place only 2 Award tiles       • In the Nice Sandra variant, you are only        keep your strategy.
+                  on the last space of each department’s             rewarded PP for Banked Shifts you have
+                                                                                                                  • W
+                                                                                                                     atch what Designs your opponents
+                  training track.                                    over 5, instead of for all of your Banked
+                                                                                                                    take; they may use them to claim a Car
+                                                                     Shifts.
+                                                                                                                    that you want!
+                                                                  • T here are 5 new Final Goal tiles to
+          Make the following changes during the game:                                                             • T ested Designs are valuable. If you are
+                                                                     choose from during Setup.
+                                                                                                                     investing in Designs of a certain Model,
+               • A t the end of a Meeting, draw 1
+                                                                                                                     don’t leave it to the last minute to
+                  Per formance Goal from the deck to
+                                                                                                                     claim the Car you need to test those
+                  make the 4th Per formance Goal for the
+                                                                                                                     upgrades.
+                  next Meeting.
+                                                                                                                     on’t be afraid of using the Workstations
+                                                                                                                  • D
+                                                                                                                    with fewer Shifts. These allow you to
+                                                                                                                    take your turn before a player on the
+
+          2-PLAYER RULES                                                                                           other Workstation.
+                                                                                                                     se Banked Shifts to maximize your turn.
+                                                                                                                  • U
+
+
+                REMINDER
+                                                                                                                  • In Logistics, try to take at least 1
+                                                                                                                     Car Part that you may exchange at
+                                                                                                                     Recycling; 1 type gives you access to
+                                                                                                                     the other 3.
+          Make the following changes to the setup:                                                                • V
+                                                                                                                     isiting Administration is the only way
+                                                                                                                    to work in the same department on
+               • C over the Test track printed on the                                                              consecutive turns.
+                  Game board with the Test track overlay
+                  showing the side with 2 people.                                                                 • If you lose your ‘momentum’, visiting
+                                                                                                                     the Administration is the best way to
+               • F actory Goals: Place only 1 Generic                                                               recover.
+                  Speech token on each Factory Goal, for
+                  a total of 6 Speech tokens on Factory                                                           • K
+                                                                                                                     eep one eye on the Factory Goals.
+                  Goals.                                                                                            Those extra Speech tokens are very
+                                                                                                                    useful.
+               • Training Awards: Place only 2 Award tiles
+                  on the last space of each department’s                                                          • A
+                                                                                                                     ssemble Cars that are in Demand to
+                  training track.                                                                                   grant you Speech tokens.
+                                                                                                                  • R
+                                                                                                                     emember the Per formance Goals and
+                                                                                                                    collect as many Speech tokens as you
+          Make the following changes during the game:                                                               can. You can score a lot of PP in the
+               • A t the end of a Meeting, draw 2                                                                  Meetings.
+                  Per formance Goals from the deck to                                                             • W
+                                                                                                                     hen you unlock a Certification benefit,
+                  make the 3rd and 4th Per formance                                                                 it can be used immediately.
+                  Goals for the next Meeting.
+                                                                                                                  • K
+                                                                                                                     eep an eye on the Production Cycle
+               • R ule change: Players cannot move to a                                                            and Week markers. The end of the game
+                  department where Sandra is. However,                                                              may come sooner than you expect.
+                  she can move to a department where
+                  a player is. This is even true in the
+                  Administration Department.
+               • R ule change: When Sandra is in the
+                  Design department, she removes the 8                                                                                                                  23
+                  rightmost tiles instead of 4.
+
+
+
+
+Kanban EV Rules.indd 23                                                                                                                                        3/26/20 8:13 AM
+          FINAL SCORING
+          At the end of the game, each player per forms                    4. G ain PP for each of your Cars in your                      6. For each of your Tested Designs,
+          the following steps:                                                 garages. The PP gained per type is shown                    gain PP equal to the value of the Car
+                                                                               under the Garages on your Player board.                     Part depicted on it. The Part’s value is
+                                                                       	The value of the Cars are as follows:                             indicated above the Upgrade Value
+               1. S pend 1 Speech token per achievement                                                                                   track. Remember, a Tested Design is an
+                  you wish to score on the Final Goal                    City Car 2 PP, SUV 3 PP, Truck 4 PP, Sports
+                                                                         Car 5 PP, Concept Car 6 PP.                                       Upgraded Design for a Car you have in
+                  tile. Each player may score each                                                                                         your garages. These are the designs above
+                  achievement on the tile once (more                                                                                       your Player board.
+                  than one player can score the same
+                  achievement). You may use Generic                       Example:
+                  Speech tokens. Final Goal tiles are                     P u rp le ha s 2 Cit y Ca rs, a Tru c k a nd 1                 Example:
+                  described in the Reference book.                        S p o rt s Ca r in her ga ra ge. P u rp le sc ores
+                                                                                                                                         Pur pl e has Upgr ad ed Des i gns for the
+                                                                          1 3 P P.
+                                                                                                                                         fol l owi ng M od el s :
+                                                                                                                                         Dr i vetr ai n from the Ci ty Car, M otor, and
+                                                                                                                                         Autopi l ot Sy s tem from the Spor ts Car,
+                                                                                                                                         no Upgr ad es on the Tr uck and another
+                                                                                                                                         M otor from a Concept Car.
+                                                                                                                                         T he Des i gns from the Ci ty Car and the
+                                                                                                                                         Spor ts Car are cons i d ered to be Tes ted
+                                                                                                                                         Des i gns as he has at l eas t 1 matchi ng
+                                                                                                                                         Car i n hi s gar ages . T he Upgr ad ed M otor
+                                                                                                                                         from the Concept Car i s not cons i d ered
+                                                                                                                                         to be Tes ted , becaus e there i s no
+          Orange achieved all Goals, but since she only has 2 Speech
+                                                                                                                                         Concept Car i n hi s gar ages .
+          tokens, she can score only 2 of them. Orange chooses to      Purple gains 4 PP for the City Cars, 4 PP for the Truck and 5
+          score the 1st and 3rd Goals, which scores her 15 PP.         PP for the Sports Car.                                            He therefore s cores for the val ue of the
+                                                                                                                                         Dr i vetr ai n, M otor, and Autopi l ot Sy s tem
+                                                                                                                                         Car Par ts s hown on the Val ue Par ts tr ack;
+               2. Earn 1 PP per Shift you have banked.                     5. Score for relative positions on each                     6 + 5 + 4 = 15 PP.
+                                                                              department’s training track:
+                                                                             • 1st: 5 PP
+                                                                             • 2nd: 3 PP
+                                                                             • 3rd: 1 PP
+
+
+                                                                          Example:
+                                                                          I n t his sit u a t io n, Ora nge sc o res 5 P P, Bl ue
+                                                                          sc o res 3 P P a nd no b o dy sc o res t he 1 PP
+                                                                          fo r 3 rd p la c e.
+          Purple gains 2 PP, Ye l l ow 4 PP, Blue and Orange 0 PP.
+
+
+
+
+               3. E arn 1 PP per Speech token (either your
+                   own color, or Generic), Book, and Parts
+                   Voucher on your Player board.
+                                                                                                                                       Purple gains: 6 PP for testing the Drivetrain, 5 PP for the
+                                                                                                                                       tested Autopilot System, and 4 points for his tested Motor.
+
+
+                                                                                                                                          The player with the most PP is the winner.
+
+                                                                       Ye llo w and Purple didn’t train, so they gain 0 PP.
+                                                                                                                                          In the event of a tie, the tie-breakers are
+                                                                                                                                          as follows:
+                                                                       Note: If more than one marker is on the same po-                     1. The most Cars
+24                                                                            sition, ties are broken in order of the markers                2. The most Tested Designs
+                                                                              from top to bottom in the stack. So, ties go to
+          Blue gains 4 PP.                                                    the player who had the most recent training.                   3. The most Banked Shifts
+                                                                             A player who has not done any training in a                  If still tied, all tied players share that
+                                                                             department cannot earn any PP for this step.                 position.
+
+
+
+
+Kanban EV Rules.indd 24                                                                                                                                                                          3/26/20 8:13 AM
+

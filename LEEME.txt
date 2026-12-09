@@ -1,0 +1,8 @@
+Kanban EV digital (v0.1, en desarrollo)
+- Kanban_EV.html: abre este archivo solo (funciona sin conexión; iPhone, iPad y PC).
+- web/: la misma app en archivos sueltos (necesita servidor local: python3 -m http.server).
+- src/: motor de reglas, IA, entrenador (node train.js N salida.json) y pruebas.
+- assets_originales_del_mod/: texturas, modelos y PDFs originales del mod (máxima calidad).
+Pendiente: modo solitario, modelos 3D reales del mod, más entrenamiento de la IA.
+
+v0.2: modo Solitario (menu: Jugadores -> "Solitario"). Colegas Turczi y Lacerda, cartas de dificultad, rangos finales.
