@@ -52,3 +52,14 @@ Nueva fuente independiente: el guion global.lua del mod (cuenta de componentes, 
 Verificados sin cambios: cargadores 8/11/14 (guion), fichas de discurso de objetivos de fábrica 2p 1+1, 3p 2+1, 4p 2+2, solitario 1 objetivo por tipo con 1 ficha, 35 diseños (7 por modelo), 40 coches (8 por tipo), 3 tipos en reciclaje, 6 piezas en almacén, 15 PP, 1 vale, 1+4 fichas de discurso, mano de 3 (4 en solitario) y 2 Kanban, Lacerda empieza en la 2.ª casilla.
 Pruebas de mutación: 5 errores inyectados, 5 detectados.
 Pendiente (solo en imágenes/expansión): longitud de la pista 6/8/10, capacidad de almacén 5/6, costes de cargadores, textos de la expansión.
+
+## v0.8 — Verificación externa (internet)
+Confirmado con reglas oficiales (Tabletopia/Meepletron), Upgrade Pack (RulesPal) y reglas de Kanban Drivers:
+- Almacén: 5 plazas base; certificación de Logística = +1 (6). Recoger = cualquier nº de piezas de un almacén, limitado por espacio. Motor: OK (storageCap).
+- Cargadores: reserva 2+3/jugador (8/11/14); coste 1 turno; 1 por turno; 5 habilidades con el texto del motor; fin de partida 1 PP por coche en garajes por cargador. Motor: OK.
+- Certificaciones por departamento: Diseño +1 diseño; Logística +1 pieza; Ensamblaje 5.º garaje; I+D desbloquea doble mejora; Administración +1 ficha de discurso. Motor: OK.
+- Máx. 4 coches tras el Pace Car; el Meeting se activa al alcanzar/cruzar casilla rayada. Motor: OK.
+Sin fuente textual (solo en imagen del tablero): longitud exacta de la pista (6/8/10 es suposición), departamentos de las losetas de certificación.
+Dudoso: un resumen comercial dice que el cargador se toma en I+D o Administración; las reglas oficiales solo citan Administración (motor: Administración).
+Verificado por imagen (overlays del mod ov2/ov3 y pista impresa del tablero, contando casillas): 2 jug. = 6 casillas (3 arriba + 3 abajo, curvas incluidas), 3 jug. = 8 (curvas de 1 casilla), 4 jug. = 10 (curvas de 2 casillas). 2 casillas rayadas enfrentadas (a trackLen/2). Motor: OK (6/8/10, stripes [0, len/2]).
+Losetas de certificación (Factory Goals de tipo «Certificaciones»): según el reglamento (setup 5, pág. 16) NO pertenecen a un departamento concreto; se colocan en los espacios numerados sobre la pista de certificación (5A) y puntúan por NÚMERO de certificaciones (2..5), igual que las de coches (I+D) y diseños mejorados (I+D). Motor: s.factory.cert con umbrales 2..5, checkFactory tras certificar. Resuelto: no existía dato pendiente.
