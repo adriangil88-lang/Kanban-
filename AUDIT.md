@@ -63,3 +63,9 @@ Sin fuente textual (solo en imagen del tablero): longitud exacta de la pista (6/
 Dudoso: un resumen comercial dice que el cargador se toma en I+D o Administración; las reglas oficiales solo citan Administración (motor: Administración).
 Verificado por imagen (overlays del mod ov2/ov3 y pista impresa del tablero, contando casillas): 2 jug. = 6 casillas (3 arriba + 3 abajo, curvas incluidas), 3 jug. = 8 (curvas de 1 casilla), 4 jug. = 10 (curvas de 2 casillas). 2 casillas rayadas enfrentadas (a trackLen/2). Motor: OK (6/8/10, stripes [0, len/2]).
 Losetas de certificación (Factory Goals de tipo «Certificaciones»): según el reglamento (setup 5, pág. 16) NO pertenecen a un departamento concreto; se colocan en los espacios numerados sobre la pista de certificación (5A) y puntúan por NÚMERO de certificaciones (2..5), igual que las de coches (I+D) y diseños mejorados (I+D). Motor: s.factory.cert con umbrales 2..5, checkFactory tras certificar. Resuelto: no existía dato pendiente.
+
+## v0.9 — Entorno 3D y piezas
+Cielo y mesa de mármol del mod; objetivos finales/de fábrica, rendimiento, demanda, premios, reserva, bandeja por jugador (garajes, turnos en banco, cargadores, formación) y marcadores de certificación. Losetas con reglas: generadas desde datos del motor; cielo, mesa y discos de turno: imágenes del mod. Auditoría sin cambios.
+
+## v0.9b
+Tableros de jugador con las texturas originales del mod (2000 px, por color); piezas también para los bots; zona de cámara «objetivos» (doble toque al norte del tablero).
