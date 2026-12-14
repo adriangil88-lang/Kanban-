@@ -33,7 +33,7 @@
       case 'design': return 'Tomar ' + dsgTxt(s.design.rows[a.row][a.col]) + (a.col === 2 ? ' (+1 turno en banco)' : a.col === 3 ? ' (+1 libro)' : '');
       case 'adesign': return 'Diseño avanzado: pila ' + ({ first0: 'superior', first1: 'inferior', central: 'central' })[a.src];
       case 'kanban': return 'Pedido Kanban: carta ' + (a.card + 1) + (a.top ? ' (4 arriba)' : ' (4 abajo)') + (a.rot ? ' girada' : '');
-      case 'collect': return 'Recoger todas las piezas de ' + PN[a.part];
+      case 'collect': return 'Recoger ' + (a.n || 'todas las') + ' pieza' + (a.n === 1 ? '' : 's') + ' de ' + PN[a.part];
       case 'voucher': return 'Recibir vale de piezas';
       case 'recycle': return 'Reciclar: dar ' + PN[a.give] + ' ↔ tomar ' + PN[a.take];
       case 'provide': return 'Aportar ' + PN[a.part] + (a.voucher ? ' (vale)' : '') + ' al ' + MN[a.model] + (a.path && a.path.length ? ' · ruta ' + a.path.join('') : '');

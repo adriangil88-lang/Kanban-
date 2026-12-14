@@ -69,3 +69,8 @@ Cielo y mesa de mármol del mod; objetivos finales/de fábrica, rendimiento, dem
 
 ## v0.9b
 Tableros de jugador con las texturas originales del mod (2000 px, por color); piezas también para los bots; zona de cámara «objetivos» (doble toque al norte del tablero).
+
+## v1.0 — Auditoría frase a frase (reglas vs motor)
+Corregidas (violaciones reales): 1 sola ficha de Objetivo Final (antes 3); pilas de diseño 9/9/9; eliminado bonus extra al tomar los 4 diseños de beneficio; ficha de Discurso genérico por Demanda se convierte al instante; coche retirado de la pista de ritmo vuelve a la reserva; bloqueo de Sandra en 2J/solo siempre; Recoger elige el número de piezas; ficha de Reunión va en el Objetivo jugado ese turno; solo: marcadores de certificación de colegas contados desde la derecha.
+Falsos positivos: ninguno pendiente. Oráculo 100 partidas: sin violaciones; mutaciones train/claimcost/tokens/voucher/collect detectadas; nuevos checks setup-final-goal-one-tile y setup-design-stacks-9.
+Sin verificar: texto de FAQ por pregunta (solo resúmenes), nº de espacios de ensamblaje y fichas Demanda sin re-contrastar con imagen, IA no reentrenada tras los cambios.

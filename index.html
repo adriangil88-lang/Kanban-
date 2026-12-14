@@ -330,9 +330,9 @@ body:not(.land):not(.dev-phone) #ctlpanel{display:none}
     const ids = D.PERF.filter(p => s.opts.expansion || !p.exp).map(p => p.id);
     s.perfDeck = shuffle(s, ids);
     for (let i = 0; i < 3 && s.perfDeck.length; i++) s.perfRow.push(s.perfDeck.pop());
-    // final goals: pick 3 distinct tiles
+    // final goals: libro paso 19: UNA sola loseta de Objetivo final al azar
     const pool = D.FG.map((_, i) => i).filter(i => s.opts.expansion || i < D.FG_BASE);
-    s.fgTiles = shuffle(s, pool).slice(0, 3);
+    s.fgTiles = shuffle(s, pool).slice(0, 1);
     // set up conveyor with a car on each lane start and first plate
     D.LANES.forEach(m => { s.conveyor['ST' + m] = m; s.conveyor[D.CONV.firstPlate[m]] = m; });
     s.kanbanDeck = shuffle(s, D.KANBAN.map((_, i) => i));
@@ -434,11 +434,13 @@ body:not(.land):not(.dev-phone) #ctlpanel{display:none}
     let got = 0;
     for (let i = 0; i < 2; i++) {
       if (D.DEMANDS[s.demandTiles[i]][0] === model && s.demandTok[i] > 0) {
-        s.demandTok[i]--; pl.speech.board = pl.speech.board; pl.genSpeech = (pl.genSpeech || 0) + 1; got++;
+        s.demandTok[i]--; got++;
+        // ficha de discurso genérica: se devuelve a la reserva y una ficha propia pasa al tablero (si no hay hueco, queda al lado)
+        if (pl.speech.supply > 0 && pl.speech.board < 4 + (pl.certLevel[4] >= 1 ? 1 : 0)) { pl.speech.supply--; pl.speech.board++; } else pl.genSpeech = (pl.genSpeech || 0) + 1;
         break;
       }
     }
-    if (s.pace.length >= 4) s.pace.shift();     // removed car returns to supply
+    if (s.pace.length >= 4) { const r = s.pace.shift(); s.carSupply[r]++; }     // libro: el coche retirado vuelve a la reserva
     s.pace.push(model);
     return got;
   }
@@ -512,8 +514,7 @@ body:not(.land):not(.dev-phone) #ctlpanel{display:none}
     C.shuffle(s, tiles);
     s.design = { rows: [[], []], first: [[], []], central: [] };
     const take = n => tiles.splice(0, n);
-    s.design.first[0] = take(5); s.design.first[1] = take(5);
-    s.design.central = take(tiles.length - 8);
+    s.design.central = take(9); s.design.first[0] = take(9); s.design.first[1] = take(9);   // libro paso 11: 3 pilas de 9 (Central + 2 Primera Oficina)
     s.design.rows[0] = take(4); s.design.rows[1] = take(4);
   }
   function designColBenefit(col) { return col === 2 ? 'bank' : col === 3 ? 'book' : null; }
@@ -551,11 +552,7 @@ body:not(.land):not(.dev-phone) #ctlpanel{display:none}
       if (b === 'bank') { gainBank(s, p, 1); ev.push('bank'); }
       if (b === 'book') { gainBook(s, p, 1); ev.push('book'); }
       p.extra.well = p.extra.well || 0; p.extra.well++;
-      // all four benefit-column designs in one turn: +1 bank +1 book extra
-      p.extra.wellCols = p.extra.wellCols || [];
-      p.extra.wellCols.push(src.row + ':' + src.col);
-      const need = ['0:2', '1:2', '0:3', '1:3'];
-      if (need.every(k => p.extra.wellCols.includes(k)) && !p.extra.wellDone) { gainBank(s, p, 1); gainBook(s, p, 1); p.extra.wellDone = true; ev.push('wellAll'); }
+      // libro: «si tomas los cuatro diseños de esas casillas ganas 2 turnos en banco y 2 libros» = suma de los 4 beneficios individuales (sin extra)
     } else if (src === 'first0' || src === 'first1') {
       const r = src === 'first0' ? 0 : 1;
       tile = s.design.first[r].pop();
@@ -590,7 +587,7 @@ body:not(.land):not(.dev-phone) #ctlpanel{display:none}
     p.extra.kanbanDone = true;
     return { ok: true, added };
   }
-  function collectParts(s, p, part, n) {
+  function collectParts(s, p, part, n) {   // libro: «cualquier número de piezas de un almacén»
     n = Math.min(n, s.wh[part], storageCap(p) - partsHeld(p));
     if (n <= 0) return { ok: false };
     s.wh[part] -= n; p.parts[part] += n; return { ok: true, n };
@@ -1003,7 +1000,7 @@ body:not(.land):not(.dev-phone) #ctlpanel{display:none}
   // after the human chose a Certification space in the leftmost section
   function placeMarkers(s, slot) {
     const T = botOf(s, 'T'), L = botOf(s, 'L');
-    const ls = slot === 0 ? 1 : 0, ts = slot === 2 ? 3 : 2;
+    const ls = slot === 3 ? 2 : 3, ts = slot === 1 ? 0 : 1;   // libro solitario: Lacerda 1.ª posición (o 2.ª), Turczi 3.ª (o 4.ª), contando desde la derecha
     [[L, ls], [T, ts]].forEach(([p, sl]) => { s.certSlots[0][sl] = p.seat; p.certSection = 0; p.certSlot = sl; });
   }
   // replaces the normal "New Employee Orientation" picks
@@ -1099,7 +1096,7 @@ body:not(.land):not(.dev-phone) #ctlpanel{display:none}
     p.certLevel[dept] = 1;
     if (!s.solo.firstCert[dept]) { s.solo.firstCert[dept] = true; loss(s, 2); }
     const sec = p.certSection + 1; if (sec >= D.CERT_TRACK.length) return;
-    let sl; if (p.bot === 'L') sl = s.certSlots[sec][0] === 0 ? 1 : 0; else sl = s.certSlots[sec][2] === 0 ? 3 : 2;
+    let sl; if (p.bot === 'L') sl = s.certSlots[sec][3] === 0 ? 2 : 3; else sl = s.certSlots[sec][1] === 0 ? 0 : 1;   // 1.ª/2.ª (Lacerda) y 3.ª/4.ª (Turczi) contando desde la derecha
     if (s.certSlots[sec][sl] != null) { sl = [0, 1, 2, 3].find(i => s.certSlots[sec][i] == null); if (sl == null) return; }
     s.certSlots[p.certSection][p.certSlot] = null;
     s.certSlots[sec][sl] = p.seat; p.certSection = sec; p.certSlot = sl;
@@ -1148,7 +1145,7 @@ body:not(.land):not(.dev-phone) #ctlpanel{display:none}
         if (e.t !== 'exit') return;
         loss(s, e.pp);
         for (let i = 0; i < 2; i++) if (D.DEMANDS[s.demandTiles[i]][0] === e.model && s.demandTok[i] > 0) { s.demandTok[i]--; loss(s, speechPP(s)); break; }
-        if (s.pace.length >= 4) s.pace.shift();
+        if (s.pace.length >= 4) { const r = s.pace.shift(); s.carSupply[r]++; }
         s.pace.push(e.model);
       });
       return true;
@@ -1580,7 +1577,7 @@ body:not(.land):not(.dev-phone) #ctlpanel{display:none}
         acts.push({ k: 'mtg', play: h, place: null });
         const g = D.PERF.find(x => x.id === h);
         if (tokAvail) acts.push({ k: 'mtg', play: h, place: h });
-        tableIds.forEach(t => { if (canPlace(t)) acts.push({ k: 'mtg', play: h, place: t }); });
+        // libro/Reference book: si juegas tu Objetivo y colocas ficha en el mismo turno, la ficha va en el Objetivo que has jugado
       });
       tableIds.forEach(t => { if (canPlace(t)) acts.push({ k: 'mtg', play: null, place: t }); });
     } else {
@@ -1688,7 +1685,7 @@ body:not(.land):not(.dev-phone) #ctlpanel{display:none}
     }
     if (td.includes(2) && can1) {
       if (!c.didKanban && p.kanban.length) p.kanban.forEach(card => { [true, false].forEach(top => [false, true].forEach(rot => out.push({ k: 'kanban', card, top, rot }))); });
-      for (let x = 0; x < 6; x++) if (s.wh[x] > 0 && B.partsHeld(p) < B.storageCap(p)) out.push({ k: 'collect', part: x });
+      for (let x = 0; x < 6; x++) { const mx = Math.min(s.wh[x], B.storageCap(p) - B.partsHeld(p)); for (let n = 1; n <= mx; n++) out.push({ k: 'collect', part: x, n }); }   // libro: «cualquier número de piezas de un almacén» (elige el jugador)
       if (p.certLevel[2] >= 1 && !c.didVouch && s.tok.vouch > 0) out.push({ k: 'voucher' });
     }
     if (td.includes(1)) recycleActions(s, p, out), assemblyActions(s, p, out, can1);
@@ -1817,7 +1814,7 @@ body:not(.land):not(.dev-phone) #ctlpanel{display:none}
     const who = s.selOrder[s.selIdx]; const p = s.players[who]; const out = [];
     for (let d = 0; d < 5; d++) {
       if (s.day > 1 && p.dept === d) continue;
-      if ((s.n === 2 || s.solo) && !s.sandraMoved && s.sandraPos.dept === d) continue;
+      if ((s.n === 2 || s.solo) && s.sandraPos.dept === d && !(s.solo && s.players[who].bot)) continue;
       for (let k = 0; k < 2; k++) { if (s.ws[d][k] == null) out.push({ k: 'select', dept: d, slot: k }); }
     }
     return out;
@@ -1908,7 +1905,7 @@ body:not(.land):not(.dev-phone) #ctlpanel{display:none}
       case 'design': { pay(s, p, 1); const r = B.takeDesign(s, p, { row: a.row, col: a.col }); c.touchedDesign = true; break; }
       case 'adesign': { pay(s, p, 1); B.takeDesign(s, p, a.src); c.touchedDesign = true; break; }
       case 'kanban': { pay(s, p, 1); B.issueKanban(s, p, a.card, a.top, a.rot); c.didKanban = true; break; }
-      case 'collect': { pay(s, p, 1); B.collectParts(s, p, a.part, 99); break; }
+      case 'collect': { pay(s, p, 1); B.collectParts(s, p, a.part, a.n || 99); break; }
       case 'voucher': { pay(s, p, 1); B.receiveVoucher(s, p); c.didVouch = true; break; }
       case 'recycle': A.recycleSwap(s, p, a.give, a.take); break;
       case 'provide': {
@@ -2813,7 +2810,7 @@ body.hc button.act,body.hc #ctl button,body.hc #ctl select{background:#000;borde
       case 'design': return 'Tomar ' + dsgTxt(s.design.rows[a.row][a.col]) + (a.col === 2 ? ' (+1 turno en banco)' : a.col === 3 ? ' (+1 libro)' : '');
       case 'adesign': return 'Diseño avanzado: pila ' + ({ first0: 'superior', first1: 'inferior', central: 'central' })[a.src];
       case 'kanban': return 'Pedido Kanban: carta ' + (a.card + 1) + (a.top ? ' (4 arriba)' : ' (4 abajo)') + (a.rot ? ' girada' : '');
-      case 'collect': return 'Recoger todas las piezas de ' + PN[a.part];
+      case 'collect': return 'Recoger ' + (a.n || 'todas las') + ' pieza' + (a.n === 1 ? '' : 's') + ' de ' + PN[a.part];
       case 'voucher': return 'Recibir vale de piezas';
       case 'recycle': return 'Reciclar: dar ' + PN[a.give] + ' ↔ tomar ' + PN[a.take];
       case 'provide': return 'Aportar ' + PN[a.part] + (a.voucher ? ' (vale)' : '') + ' al ' + MN[a.model] + (a.path && a.path.length ? ' · ruta ' + a.path.join('') : '');

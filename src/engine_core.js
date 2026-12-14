@@ -61,9 +61,9 @@
     const ids = D.PERF.filter(p => s.opts.expansion || !p.exp).map(p => p.id);
     s.perfDeck = shuffle(s, ids);
     for (let i = 0; i < 3 && s.perfDeck.length; i++) s.perfRow.push(s.perfDeck.pop());
-    // final goals: pick 3 distinct tiles
+    // final goals: libro paso 19: UNA sola loseta de Objetivo final al azar
     const pool = D.FG.map((_, i) => i).filter(i => s.opts.expansion || i < D.FG_BASE);
-    s.fgTiles = shuffle(s, pool).slice(0, 3);
+    s.fgTiles = shuffle(s, pool).slice(0, 1);
     // set up conveyor with a car on each lane start and first plate
     D.LANES.forEach(m => { s.conveyor['ST' + m] = m; s.conveyor[D.CONV.firstPlate[m]] = m; });
     s.kanbanDeck = shuffle(s, D.KANBAN.map((_, i) => i));

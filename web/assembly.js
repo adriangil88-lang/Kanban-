@@ -90,11 +90,13 @@
     let got = 0;
     for (let i = 0; i < 2; i++) {
       if (D.DEMANDS[s.demandTiles[i]][0] === model && s.demandTok[i] > 0) {
-        s.demandTok[i]--; pl.speech.board = pl.speech.board; pl.genSpeech = (pl.genSpeech || 0) + 1; got++;
+        s.demandTok[i]--; got++;
+        // ficha de discurso genérica: se devuelve a la reserva y una ficha propia pasa al tablero (si no hay hueco, queda al lado)
+        if (pl.speech.supply > 0 && pl.speech.board < 4 + (pl.certLevel[4] >= 1 ? 1 : 0)) { pl.speech.supply--; pl.speech.board++; } else pl.genSpeech = (pl.genSpeech || 0) + 1;
         break;
       }
     }
-    if (s.pace.length >= 4) s.pace.shift();     // removed car returns to supply
+    if (s.pace.length >= 4) { const r = s.pace.shift(); s.carSupply[r]++; }     // libro: el coche retirado vuelve a la reserva
     s.pace.push(model);
     return got;
   }

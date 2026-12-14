@@ -247,7 +247,7 @@
         acts.push({ k: 'mtg', play: h, place: null });
         const g = D.PERF.find(x => x.id === h);
         if (tokAvail) acts.push({ k: 'mtg', play: h, place: h });
-        tableIds.forEach(t => { if (canPlace(t)) acts.push({ k: 'mtg', play: h, place: t }); });
+        // libro/Reference book: si juegas tu Objetivo y colocas ficha en el mismo turno, la ficha va en el Objetivo que has jugado
       });
       tableIds.forEach(t => { if (canPlace(t)) acts.push({ k: 'mtg', play: null, place: t }); });
     } else {
@@ -355,7 +355,7 @@
     }
     if (td.includes(2) && can1) {
       if (!c.didKanban && p.kanban.length) p.kanban.forEach(card => { [true, false].forEach(top => [false, true].forEach(rot => out.push({ k: 'kanban', card, top, rot }))); });
-      for (let x = 0; x < 6; x++) if (s.wh[x] > 0 && B.partsHeld(p) < B.storageCap(p)) out.push({ k: 'collect', part: x });
+      for (let x = 0; x < 6; x++) { const mx = Math.min(s.wh[x], B.storageCap(p) - B.partsHeld(p)); for (let n = 1; n <= mx; n++) out.push({ k: 'collect', part: x, n }); }   // libro: «cualquier número de piezas de un almacén» (elige el jugador)
       if (p.certLevel[2] >= 1 && !c.didVouch && s.tok.vouch > 0) out.push({ k: 'voucher' });
     }
     if (td.includes(1)) recycleActions(s, p, out), assemblyActions(s, p, out, can1);
@@ -484,7 +484,7 @@
     const who = s.selOrder[s.selIdx]; const p = s.players[who]; const out = [];
     for (let d = 0; d < 5; d++) {
       if (s.day > 1 && p.dept === d) continue;
-      if ((s.n === 2 || s.solo) && !s.sandraMoved && s.sandraPos.dept === d) continue;
+      if ((s.n === 2 || s.solo) && s.sandraPos.dept === d && !(s.solo && s.players[who].bot)) continue;
       for (let k = 0; k < 2; k++) { if (s.ws[d][k] == null) out.push({ k: 'select', dept: d, slot: k }); }
     }
     return out;
@@ -575,7 +575,7 @@
       case 'design': { pay(s, p, 1); const r = B.takeDesign(s, p, { row: a.row, col: a.col }); c.touchedDesign = true; break; }
       case 'adesign': { pay(s, p, 1); B.takeDesign(s, p, a.src); c.touchedDesign = true; break; }
       case 'kanban': { pay(s, p, 1); B.issueKanban(s, p, a.card, a.top, a.rot); c.didKanban = true; break; }
-      case 'collect': { pay(s, p, 1); B.collectParts(s, p, a.part, 99); break; }
+      case 'collect': { pay(s, p, 1); B.collectParts(s, p, a.part, a.n || 99); break; }
       case 'voucher': { pay(s, p, 1); B.receiveVoucher(s, p); c.didVouch = true; break; }
       case 'recycle': A.recycleSwap(s, p, a.give, a.take); break;
       case 'provide': {

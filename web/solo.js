@@ -65,7 +65,7 @@
   // after the human chose a Certification space in the leftmost section
   function placeMarkers(s, slot) {
     const T = botOf(s, 'T'), L = botOf(s, 'L');
-    const ls = slot === 0 ? 1 : 0, ts = slot === 2 ? 3 : 2;
+    const ls = slot === 3 ? 2 : 3, ts = slot === 1 ? 0 : 1;   // libro solitario: Lacerda 1.ª posición (o 2.ª), Turczi 3.ª (o 4.ª), contando desde la derecha
     [[L, ls], [T, ts]].forEach(([p, sl]) => { s.certSlots[0][sl] = p.seat; p.certSection = 0; p.certSlot = sl; });
   }
   // replaces the normal "New Employee Orientation" picks
@@ -161,7 +161,7 @@
     p.certLevel[dept] = 1;
     if (!s.solo.firstCert[dept]) { s.solo.firstCert[dept] = true; loss(s, 2); }
     const sec = p.certSection + 1; if (sec >= D.CERT_TRACK.length) return;
-    let sl; if (p.bot === 'L') sl = s.certSlots[sec][0] === 0 ? 1 : 0; else sl = s.certSlots[sec][2] === 0 ? 3 : 2;
+    let sl; if (p.bot === 'L') sl = s.certSlots[sec][3] === 0 ? 2 : 3; else sl = s.certSlots[sec][1] === 0 ? 0 : 1;   // 1.ª/2.ª (Lacerda) y 3.ª/4.ª (Turczi) contando desde la derecha
     if (s.certSlots[sec][sl] != null) { sl = [0, 1, 2, 3].find(i => s.certSlots[sec][i] == null); if (sl == null) return; }
     s.certSlots[p.certSection][p.certSlot] = null;
     s.certSlots[sec][sl] = p.seat; p.certSection = sec; p.certSlot = sl;
@@ -210,7 +210,7 @@
         if (e.t !== 'exit') return;
         loss(s, e.pp);
         for (let i = 0; i < 2; i++) if (D.DEMANDS[s.demandTiles[i]][0] === e.model && s.demandTok[i] > 0) { s.demandTok[i]--; loss(s, speechPP(s)); break; }
-        if (s.pace.length >= 4) s.pace.shift();
+        if (s.pace.length >= 4) { const r = s.pace.shift(); s.carSupply[r]++; }
         s.pace.push(e.model);
       });
       return true;

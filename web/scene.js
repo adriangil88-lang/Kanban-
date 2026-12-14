@@ -25,15 +25,15 @@ function ppPos(pp) {
 
 function create(container) {
   const renderer = new THREE.WebGLRenderer({ antialias: true });
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 3));
   container.appendChild(renderer.domElement);
-  const scene = new THREE.Scene(); scene.background = new THREE.Color(0x1a1d21);
+  const scene = new THREE.Scene(); scene.background = new THREE.Color(0x1a1d21); if (window.KEVX) KEVX.env(scene, W, H);
   const cam = new THREE.PerspectiveCamera(45, 1, 0.1, 100);
   renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
-  scene.add(new THREE.AmbientLight(0xffffff, 0.55)); scene.add(new THREE.HemisphereLight(0xfff4e0, 0x38424f, 0.4));
+  scene.add(new THREE.AmbientLight(0xffffff, 0.7)); scene.add(new THREE.HemisphereLight(0xfff4e0, 0x38424f, 0.4));
   const dl = new THREE.DirectionalLight(0xfff1dc, 0.8); dl.position.set(4, 12, 6); dl.castShadow = true;
   dl.shadow.mapSize.set(2048, 2048); dl.shadow.camera.left = -13; dl.shadow.camera.right = 13; dl.shadow.camera.top = 10; dl.shadow.camera.bottom = -10; dl.shadow.camera.near = 1; dl.shadow.camera.far = 30; dl.shadow.bias = -0.0004; dl.shadow.radius = 3; scene.add(dl);
-  let shadowsOn = true, prSet = Math.min(window.devicePixelRatio || 1, 2), frames = 0, tAcc = 0, tPrev = performance.now();
+  let shadowsOn = true, prSet = Math.min(window.devicePixelRatio || 1, 3), frames = 0, tAcc = 0, tPrev = performance.now();
   const tex = new THREE.TextureLoader();
   const bt = tex.load('board_2k.jpg'); bt.colorSpace = THREE.SRGBColorSpace; bt.anisotropy = 8;
   const board = new THREE.Mesh(new THREE.PlaneGeometry(W, H), new THREE.MeshStandardMaterial({ map: bt, roughness: 0.9 }));
@@ -46,7 +46,7 @@ function create(container) {
     ovMesh = new THREE.Mesh(new THREE.PlaneGeometry(mx(465) - mx(145), mz(255) - mz(75)), new THREE.MeshStandardMaterial({ map: t, roughness: 0.9 }));
     ovMesh.rotation.x = -Math.PI / 2; ovMesh.position.set(mx(305), 0.012, mz(165)); scene.add(ovMesh);
   }
-  const pbt = tex.load('pb_small.jpg'); pbt.colorSpace = THREE.SRGBColorSpace;
+  const pbtC = {}; const pbtOf = c => { if (!pbtC[c]) { const t = tex.load({ blue: 'pb_blue.jpg', orange: 'pb_orange.jpg', purple: 'pb_purple.jpg', yellow: 'pb_yellow.jpg' }[c]); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; pbtC[c] = t; } return pbtC[c]; };
   const pbs = [];
   const dyn = new THREE.Group(); scene.add(dyn);
 
@@ -100,6 +100,7 @@ function create(container) {
       case 'asm': return { tx: mx(1190), tz: mz(190), r: 9 };
       case 'upg': return { tx: mx(420), tz: mz(405), r: 9 };
       case 'test': return { tx: mx(305), tz: mz(165), r: 8 };
+      case 'goals': return { tx: 0.5, tz: -H / 2 - 2.8, r: 15 };
       case 'player': return { tx: -6 + (seat || 0) * 5.4, tz: H / 2 + 4.6, r: 8 };
       default: return { tx: 0, tz: 1.0, r: 13 };
     }
@@ -124,14 +125,15 @@ function create(container) {
     ray.setFromCamera(new THREE.Vector2(((cx - rc.left) / rc.width) * 2 - 1, -((cy - rc.top) / rc.height) * 2 + 1), cam);
     const pl = new THREE.Plane(new THREE.Vector3(0, 1, 0), 0), pt = new THREE.Vector3(); if (!ray.ray.intersectPlane(pl, pt)) return null;
     const px = (pt.x / W + 0.5) * 1400, py = (pt.z / H + 0.5) * 782;
+    if (pt.z < -H / 2 - 0.2 && pt.z > -H / 2 - 7 && Math.abs(pt.x) < 17) return { zone: 'goals' };
     if (py > 782) { const seat = Math.round((pt.x + 6) / 5.4); return seat >= 0 && seat <= 3 ? { zone: 'player', seat } : null; }
     for (const k of Object.keys(ZONE_PX)) { const r = ZONE_PX[k]; if (px >= r[0] && px <= r[1] && py >= r[2] && py <= r[3]) return { zone: k }; }
     return null;
   }
   let lastTap = { t: 0, x: 0, y: 0 };
-  el.addEventListener('pointerup', e => { const n = performance.now(); if (n - lastTap.t < 350 && Math.hypot(e.clientX - lastTap.x, e.clientY - lastTap.y) < 22) { lastTap.t = 0; const z = pickZone(e.clientX, e.clientY); if (z && api.onDouble) api.onDouble(z); } else lastTap = { t: n, x: e.clientX, y: e.clientY }; });
+  el.addEventListener('pointerup', e => { const n = performance.now(); if (n - lastTap.t < 350 && Math.hypot(e.clientX - lastTap.x, e.clientY - lastTap.y) < 22) { lastTap.t = 0; const z = pickZone(e.clientX, e.clientY); if (z && z.zone === 'goals') api.focus('goals', 0, 800); else if (z && api.onDouble) api.onDouble(z); } else lastTap = { t: n, x: e.clientX, y: e.clientY }; });
   function focus(zone, seat, ms) {
-    const b = zoneTarget(zone, seat); b.ph = 0.62;
+    const b = zoneTarget(zone, seat); b.ph = zone === 'goals' ? 0.35 : 0.62;
     goal = { a: { tx: o.tx, tz: o.tz, r: o.r, ph: o.ph }, b, t0: performance.now(), dur: Math.max(1, ms || 700) };
   }
 
@@ -177,7 +179,7 @@ function create(container) {
     while (dyn.children.length) dyn.remove(dyn.children[0]);
     anims = [];
     // PP markers
-    s.players.forEach((p, i) => { if (p.bot) return; const c = new THREE.Mesh(new THREE.CylinderGeometry(0.11, 0.11, 0.07 + Math.floor(Math.max(0, p.pp) / 80) * 0.05, 16), new THREE.MeshStandardMaterial({ color: new THREE.Color(D.COLOR_HEX[p.color]) })); const [x, y] = ppPos(Math.max(0, p.pp)); put(c, [x + (i % 2) * 14 - 7, y + (i > 1 ? 14 : 0)], 0.06); });
+    s.players.forEach((p, i) => { if (p.bot && typeof p.pp !== 'number') return; const c = new THREE.Mesh(new THREE.CylinderGeometry(0.11, 0.11, 0.07 + Math.floor(Math.max(0, p.pp) / 80) * 0.05, 16), new THREE.MeshStandardMaterial({ color: new THREE.Color(D.COLOR_HEX[p.color]) })); const [x, y] = ppPos(Math.max(0, p.pp)); put(c, [x + (i % 2) * 14 - 7, y + (i > 1 ? 14 : 0)], 0.06); });
     // test track
     for (let i = 0; i < 10; i++) { /* spaces implied by board */ }
     const L = s.trackLen; setOverlay(s.n); const pc = box(0.5, 0.1, 0.26, 0xffffff); put(pc, paceXY(L, s.paceCar % L), 0.1);
@@ -194,15 +196,15 @@ function create(container) {
     s.design.rows.forEach((row, r) => row.forEach((t, c) => { if (!t) return; const b = designTile(t, 0.36); put(b, [150 + c * 62 + 120, 520 + r * 42], 0.03); }));
     // player boards below main board
     s.players.forEach((p, i) => {
-      if (!pbs[i]) { const m = new THREE.Mesh(new THREE.PlaneGeometry(5.2, 5.2), new THREE.MeshStandardMaterial({ map: pbt, roughness: 0.9 })); m.rotation.x = -Math.PI / 2; scene.add(m); pbs[i] = m; }
-      pbs[i].position.set(-6 + i * 5.4, 0, H / 2 + 3.2);
+      if (!pbs[i]) { const m = new THREE.Mesh(new THREE.PlaneGeometry(5.2, 5.2), new THREE.MeshStandardMaterial({ map: pbtOf(p.color), roughness: 0.9 })); m.rotation.x = -Math.PI / 2; scene.add(m); pbs[i] = m; }
+      pbs[i].material.map = pbtOf(p.color); pbs[i].position.set(-6 + i * 5.4, 0, H / 2 + 3.2);
     });
     // player-board pieces: parts, desk designs
-    s.players.forEach((p, i) => { if (p.bot) return; let k = 0; const bx = -6 + i * 5.4 - 2.3, bz = H / 2 + 5.4;
+    s.players.forEach((p, i) => { let k = 0; const bx = -6 + i * 5.4 - 2.3, bz = H / 2 + 5.4;
       p.parts.forEach((n, x) => { for (let j = 0; j < n; j++) { const t = partTok(x, 0.22); t.position.set(bx + (k % 10) * 0.27, 0.06, bz + Math.floor(k / 10) * 0.27); dyn.add(t); k++; } });
       p.desk.forEach((d, j) => { const t = designTile(d, 0.4); t.position.set(bx + 0.2 + j * 0.45, 0.05, bz - 0.5); dyn.add(t); }); });
     // player-board pieces: books, vouchers, speech tokens, workers (mod meshes)
-    s.players.forEach((p, i) => { if (p.bot) return; const T = window.KEV_TEX; if (!T) return; const bx = -6 + i * 5.4 - 2.3, bz = H / 2 + 6.0;
+    s.players.forEach((p, i) => { const T = window.KEV_TEX; if (!T) return; const bx = -6 + i * 5.4 - 2.3, bz = H / 2 + 6.0;
       for (let j = 0; j < p.books; j++) { const t = tok('book', 0.3, T.book); t.position.set(bx + j * 0.34, 0.04, bz); dyn.add(t); }
       for (let j = 0; j < p.vouch; j++) { const t = tok('part', 0.26, T.voucher); t.position.set(bx + j * 0.3, 0.05, bz + 0.4); dyn.add(t); }
       for (let j = 0; j < (p.speech.board || 0); j++) { const t = tok('speech', 0.22, T.discs[p.color] || T.speech); t.position.set(bx + 2.4 + j * 0.26, 0.05, bz); dyn.add(t); }
@@ -221,6 +223,7 @@ function create(container) {
     }));
     // Sandra at her desk (Administration, bottom right picture)
     if (s.sandraPos && s.sandraPos.slot < 0) { const g = new THREE.Group(); const c = new THREE.Mesh(new THREE.ConeGeometry(0.2, 0.55, 14), new THREE.MeshStandardMaterial({ color: 0xc62828 })); c.position.y = 0.3; g.add(c); put(g, [1160, 625], 0.05); }
+    if (window.KEVX) KEVX.draw(s, { put, W, H, dyn, tok, box, mx, mz });
     // slide pieces from where they were; mark moved/new pieces when the change came from a rival
     const mark = !!(opts && opts.mark) || markNext; markNext = false; let marks = 0;
     dyn.children.forEach(c => {
@@ -233,7 +236,7 @@ function create(container) {
     });
   }
   function setup(s) { update(s); }
-  const api = { update, setup, focus, highlightZone, clearHighlights, pickZone, onDouble: null,
+  const api = { update, setup, focus, setCam(c) { Object.assign(o, c); }, highlightZone, clearHighlights, pickZone, onDouble: null,
     setPalette(a) { MODEL_HEX.splice(0, MODEL_HEX.length, ...a); }, setShadows(on) { shadowsOn = !!on; dl.castShadow = shadowsOn; renderer.shadowMap.enabled = shadowsOn; scene.traverse(o => { if (o.material) o.material.needsUpdate = true; }); }, setPieces(on) { dyn.visible = !!on; }, piecesVisible() { return dyn.visible; }, setAnimMs(ms) { animMs = ms; }, markNext() { markNext = true; } };
   return api;
 }

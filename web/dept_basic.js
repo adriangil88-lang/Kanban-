@@ -39,8 +39,7 @@
     C.shuffle(s, tiles);
     s.design = { rows: [[], []], first: [[], []], central: [] };
     const take = n => tiles.splice(0, n);
-    s.design.first[0] = take(5); s.design.first[1] = take(5);
-    s.design.central = take(tiles.length - 8);
+    s.design.central = take(9); s.design.first[0] = take(9); s.design.first[1] = take(9);   // libro paso 11: 3 pilas de 9 (Central + 2 Primera Oficina)
     s.design.rows[0] = take(4); s.design.rows[1] = take(4);
   }
   function designColBenefit(col) { return col === 2 ? 'bank' : col === 3 ? 'book' : null; }
@@ -78,11 +77,7 @@
       if (b === 'bank') { gainBank(s, p, 1); ev.push('bank'); }
       if (b === 'book') { gainBook(s, p, 1); ev.push('book'); }
       p.extra.well = p.extra.well || 0; p.extra.well++;
-      // all four benefit-column designs in one turn: +1 bank +1 book extra
-      p.extra.wellCols = p.extra.wellCols || [];
-      p.extra.wellCols.push(src.row + ':' + src.col);
-      const need = ['0:2', '1:2', '0:3', '1:3'];
-      if (need.every(k => p.extra.wellCols.includes(k)) && !p.extra.wellDone) { gainBank(s, p, 1); gainBook(s, p, 1); p.extra.wellDone = true; ev.push('wellAll'); }
+      // libro: «si tomas los cuatro diseños de esas casillas ganas 2 turnos en banco y 2 libros» = suma de los 4 beneficios individuales (sin extra)
     } else if (src === 'first0' || src === 'first1') {
       const r = src === 'first0' ? 0 : 1;
       tile = s.design.first[r].pop();
@@ -117,7 +112,7 @@
     p.extra.kanbanDone = true;
     return { ok: true, added };
   }
-  function collectParts(s, p, part, n) {
+  function collectParts(s, p, part, n) {   // libro: «cualquier número de piezas de un almacén»
     n = Math.min(n, s.wh[part], storageCap(p) - partsHeld(p));
     if (n <= 0) return { ok: false };
     s.wh[part] -= n; p.parts[part] += n; return { ok: true, n };
