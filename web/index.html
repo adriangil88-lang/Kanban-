@@ -2,7 +2,7 @@
 <html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <title>Kanban EV</title>
-<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#1a1d21"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><link rel="apple-touch-icon" href="icon-192.png">
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#2b1a24"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><link rel="apple-touch-icon" href="icon-192.png">
 <style>
 *{box-sizing:border-box}html,body{margin:0;height:100%;background:#1a1d21;color:#e8e8e8;font:13px/1.35 system-ui,sans-serif;overflow:hidden}
 #three{position:fixed;inset:0}
@@ -37,6 +37,29 @@ body.dev-phone.portrait #side,body.land #side{display:none}body.dev-phone.portra
 body.dev-phone.portrait #ctl{max-width:100vw}
 body.land #top{padding:2px 8px;font-size:11px}body.land #ctl{top:22px;max-width:100vw}body.land #popup{left:0;right:0;bottom:0;width:100vw;max-height:none;border-radius:0}body.land #aibar{bottom:46px}body.land #reopen{bottom:48px}
 body:not(.land):not(.dev-phone) #ctlpanel{display:none}
+
+#menu{background:radial-gradient(ellipse at 50% 18%,#ffb677 0%,#d9774a 28%,#7a3f3a 62%,#2b1a24 100%);flex-direction:column;justify-content:flex-start;align-items:center;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;font-family:ui-rounded,"SF Pro Rounded",system-ui,sans-serif}
+#menu #cover{position:absolute;left:0;right:0;top:0;height:min(46vh,430px);z-index:0;pointer-events:none}
+#menu .cv-shade{position:absolute;inset:0;background:linear-gradient(180deg,#0000 0,#0000 30%,#2b1a24cc 62%,#2b1a24 100%);pointer-events:none}
+#menu .cv-title{position:relative;z-index:1;text-align:center;margin-top:max(14px,env(safe-area-inset-top));padding:0 12px;text-shadow:0 2px 12px #3a1d1099;pointer-events:none}
+#menu .cv-title h1{margin:2px 0 0;font-size:clamp(34px,10vw,60px);letter-spacing:.14em;color:#fff4e0;font-weight:800}#menu .cv-title h1 span{color:#ffc46b}
+#menu .cv-eyebrow{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#ffe1b8}#menu .cv-sub{font-size:13px;color:#ffe9cc;margin-top:2px}
+#menu .mb.cozy{position:relative;z-index:2;margin:max(30vh,190px) 12px 24px;width:min(520px,calc(100vw - 24px));max-width:none;max-height:none;overflow:visible;background:#3a2530ee;border:1px solid #ffc98a44;border-radius:22px;padding:16px 16px 14px;box-shadow:0 18px 50px #0008,inset 0 1px 0 #ffffff14;color:#fff0dc;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+#menu .row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#menu .cozy label{display:block;margin:8px 0;font-size:13px;color:#ffe6c4}
+#menu .cozy select{display:block;width:100%;margin-top:4px;padding:10px;border-radius:12px;border:1px solid #ffc98a55;background:#2b1a24;color:#fff0dc;font-size:14px}
+#menu .cozy input[type=checkbox]{accent-color:#ff9f43;width:17px;height:17px;vertical-align:-3px;margin-right:6px}
+#menu .cozy #start{display:block;width:100%;margin:14px 0 8px;padding:15px;border-radius:16px;border:0;background:linear-gradient(180deg,#ffb257,#ee8a2e);color:#3a1d10;font-size:18px;font-weight:800;letter-spacing:.03em;box-shadow:0 6px 0 #a85a1c,0 10px 22px #0006}
+#menu .cozy #start:active{transform:translateY(3px);box-shadow:0 3px 0 #a85a1c}
+#menu .cozy details.adv{margin:8px 0;background:#2b1a2488;border-radius:14px;padding:2px 12px}
+#menu .cozy details.adv summary{cursor:pointer;padding:10px 0;font-size:14px;color:#ffd9a6;font-weight:600}
+#menu .cozy>button:not(#start){margin:6px 8px 4px 0;padding:10px 16px;border-radius:12px;border:1px solid #ffc98a66;background:#4b3140;color:#fff0dc;font-size:14px}
+#menu .cozy button.sec{margin:6px 6px 8px 0;padding:10px 16px;border-radius:12px;border:1px solid #ffc98a66;background:#4b3140;color:#fff0dc;font-size:14px}
+#menu .cozy .note{color:#e9c9a3}#menu #saves{margin-top:10px;color:#ffe6c4}#menu #saves button{border-radius:10px;border:0;background:#6b8f5e;color:#fff}#menu #saves .del{background:#9a4a42}
+@media (orientation:landscape) and (max-height:600px){
+#menu{align-items:stretch}#menu #cover{width:48%;height:100%;top:0;bottom:0}#menu .cv-shade{background:linear-gradient(90deg,#0000 0,#0000 40%,#2b1a24 56%)}
+#menu .cv-title{position:absolute;left:0;width:48%;top:0;margin-top:max(10px,env(safe-area-inset-top))}#menu .cv-title h1{font-size:clamp(28px,6vw,46px)}#menu .cv-sub{display:none}
+#menu .mb.cozy{margin:12px 14px 16px calc(48% + 6px);width:calc(52% - 24px)}}
 </style></head><body>
 <div id="three"></div>
 <div id="top"></div>
@@ -46,10 +69,14 @@ body:not(.land):not(.dev-phone) #ctlpanel{display:none}
 <select id="ctlcam" title="Cámara guiada en el turno de la IA"><option value="on1">Cámara IA ×1</option><option value="on05">Cámara IA ×½</option><option value="off">Cámara libre</option></select><span id="ctlmsg" class="warn"></span></div><div id="aibar"></div>
 <div id="popup"></div><button id="reopen">Decidir</button>
 <div id="modal"></div>
-<div id="menu"><div class="mb"><h2>Kanban EV</h2>
-<label>Jugadores <select id="np"><option value="solo">Solitario (con Turczi y Lacerda)</option><option value="2">2</option><option value="3" selected>3</option><option value="4">4</option></select></label>
+<div id="menu"><div id="cover"></div><div class="cv-shade"></div>
+<div class="cv-title"><div class="cv-eyebrow">el juego de la fábrica de coches eléctricos</div><h1>KANBAN <span>EV</span></h1><div class="cv-sub">☕ Una partida tranquila en tu mesa de trabajo</div></div>
+<div class="mb cozy">
+<div class="row2"><label>Jugadores <select id="np"><option value="solo">Solitario (con Turczi y Lacerda)</option><option value="2">2</option><option value="3" selected>3</option><option value="4">4</option></select></label>
+<label>Nivel de la IA <select id="lv"><option value="1">Fácil</option><option value="2" selected>Medio</option><option value="3">Difícil</option></select></label></div>
 <label>Cartas de dificultad (solitario) <select id="sdiff"><option value="0">Ninguna</option><option value="2" selected>2 al azar</option><option value="4">4 al azar</option><option value="9">Las 9</option></select></label>
-<label>Nivel de la IA <select id="lv"><option value="1">Fácil</option><option value="2" selected>Medio</option><option value="3">Difícil</option></select></label>
+<button id="start">▶ Empezar la partida</button>
+<details class="adv"><summary>🛠 Opciones de la partida</summary>
 <label><input type="checkbox" id="exp" checked> Expansión (Upgrade Pack: cargadores)</label>
 <label><input type="checkbox" id="special" checked> Expansión: bonos especiales de garaje</label>
 <label><input type="checkbox" id="nice"> Sandra amable</label>
@@ -57,10 +84,11 @@ body:not(.land):not(.dev-phone) #ctlpanel{display:none}
 <label><input type="checkbox" id="expert"> Ajuste experto</label>
 <label><input type="checkbox" id="delayed"> Ajuste retrasado</label>
 <label><input type="checkbox" id="allai"> Solo IA (espectador)</label>
-<label><input type="checkbox" id="confirmopt"> Confirmar mis acciones (resumen con Confirmar / Cancelar antes de ejecutar)</label>
-<button id="start">Empezar</button> <span style="display:block;margin-top:8px"><b>Online</b> (2 jugadores, conexión directa WebRTC sin servidor de partida; usa las opciones de arriba):<br><button id="onhost">🌐 Crear partida</button> <button id="onjoin">🌐 Unirme</button></span><div id="saves" style="margin-top:10px"></div></div></div>
+<label><input type="checkbox" id="confirmopt"> Confirmar mis acciones (resumen con Confirmar / Cancelar antes de ejecutar)</label></details>
+<details class="adv"><summary>🌐 Jugar online (2 jugadores)</summary><div class="note">Conexión directa WebRTC sin servidor de partida; usa las opciones de arriba.</div><button id="onhost" class="sec">🌐 Crear partida</button> <button id="onjoin" class="sec">🌐 Unirme</button></details>
+<div id="saves"></div></div></div>
 <script src="data.js"></script><script src="engine_core.js"></script><script src="assembly.js"></script><script src="dept_basic.js"></script><script src="scoring.js"></script><script src="dept_rd.js"></script><script src="solo.js"></script><script src="engine.js"></script><script src="ai.js"></script>
-<script src="cars.js"></script><script src="tex.js"></script><script src="three.min.js"></script><script src="scene.js"></script>
+<script src="cars.js"></script><script src="tex.js"></script><script src="three.min.js"></script><script src="x_tex.js"></script><script src="extras.js"></script><script src="cover.js"></script><script src="scene.js"></script>
 <script src="online.js"></script>
 <script src="polish.js"></script>
 <script src="ui.js"></script>
